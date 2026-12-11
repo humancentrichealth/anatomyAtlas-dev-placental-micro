@@ -1,0 +1,9 @@
+{
+  "job": "DEV-PLACENTAL-MICRO",
+  "assetId": "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "The local placental chart models maternal\u2013fetal cotyledon anatomy, a chorionic stem villus, syncytiotrophoblast and intervillous space.",
+  "openScope": "Complete villous network, exchange physiology and clinical calibration remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2"
+}

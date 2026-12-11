@@ -1,0 +1,1573 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2",
+  "handoff_bytes": 40606,
+  "handoff_sha256": "46dbd18d624eb26c5c1597916095feed2644864eb784955bd8d256d307aedc07",
+  "checked_at": "2026-11-29T11:19:53.334353+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\author.py",
+      "bytes": 75949,
+      "sha256": "86ba278f009790a7dbf6f3fb99148e082d1863f52bb9127f01077eb41c551537",
+      "claimed": "86ba278f009790a7dbf6f3fb99148e082d1863f52bb9127f01077eb41c551537"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\sculpt.py",
+      "bytes": 5832,
+      "sha256": "e0f927063dcc21004d5b3ba5856278977a5f396d9c5b1361824b6c4d802012e5",
+      "claimed": "e0f927063dcc21004d5b3ba5856278977a5f396d9c5b1361824b6c4d802012e5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment.py",
+      "bytes": 3537,
+      "sha256": "a2986e5119df9139d46a69f6447e67bdf4a444b457a3c9836ffb34d89f55844a",
+      "claimed": "a2986e5119df9139d46a69f6447e67bdf4a444b457a3c9836ffb34d89f55844a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\export\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.10d",
+      "bytes": 611136,
+      "sha256": "2e9f99b928edc94482e25b42f281d5e2cd54411e0d05b84e93cd8941285bee01",
+      "claimed": "2e9f99b928edc94482e25b42f281d5e2cd54411e0d05b84e93cd8941285bee01"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\export\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.sdfb",
+      "bytes": 374464,
+      "sha256": "e23e0494079b104d9875a1eb5cd2e5885b2e95cdcc23c0ee07d45666d55433e1",
+      "claimed": "e23e0494079b104d9875a1eb5cd2e5885b2e95cdcc23c0ee07d45666d55433e1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.hmc",
+      "bytes": 14176319,
+      "sha256": "2699a82304ae8b7a55ae5529ccb061d740b1364195dce8d2050646a65812feeb",
+      "claimed": "2699a82304ae8b7a55ae5529ccb061d740b1364195dce8d2050646a65812feeb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\strict\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.hmc",
+      "bytes": 14176319,
+      "sha256": "2699a82304ae8b7a55ae5529ccb061d740b1364195dce8d2050646a65812feeb",
+      "claimed": "2699a82304ae8b7a55ae5529ccb061d740b1364195dce8d2050646a65812feeb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\verification.json",
+      "bytes": 95750,
+      "sha256": "e270e20d242396e6bdf9e8385350d2de19260f078b7e4bd80dbea416a7526bab",
+      "claimed": "e270e20d242396e6bdf9e8385350d2de19260f078b7e4bd80dbea416a7526bab"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\canonical-verify.log",
+      "bytes": 5034,
+      "sha256": "1363e1c8acdd34cb6acb3f22884f9720fe30f27079976b679f80c69a129a707a",
+      "claimed": "1363e1c8acdd34cb6acb3f22884f9720fe30f27079976b679f80c69a129a707a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\semantic-parity.json",
+      "bytes": 165223,
+      "sha256": "177c26b5b59a5be56ee0e23ddfacd57c7c4a356f0502ffa7f38d9b2db1beabe5",
+      "claimed": "177c26b5b59a5be56ee0e23ddfacd57c7c4a356f0502ffa7f38d9b2db1beabe5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\source-register.json",
+      "bytes": 3246,
+      "sha256": "a2d1814790f959709ba2cf5b21a4ab25ea422f25b2e2d8de919136ffbe5aadb1",
+      "claimed": "a2d1814790f959709ba2cf5b21a4ab25ea422f25b2e2d8de919136ffbe5aadb1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\model-parameter-ledger.json",
+      "bytes": 4555,
+      "sha256": "61225e88ed6144e85643d6434d2ba31eb64f6abafd9b27cad1a0d142cd64e1ea",
+      "claimed": "61225e88ed6144e85643d6434d2ba31eb64f6abafd9b27cad1a0d142cd64e1ea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\native-model-validation.json",
+      "bytes": 4262,
+      "sha256": "c64d903f0ae39766141228ddc2a3b78cc8b65980c8c05c6264ad8d9602959be7",
+      "claimed": "c64d903f0ae39766141228ddc2a3b78cc8b65980c8c05c6264ad8d9602959be7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\hmc-member-sha256.json",
+      "bytes": 7221,
+      "sha256": "6f8e612f3e63d29d59116726a770ef19a5caee99adc8dc4026dc4d4d4e571c51",
+      "claimed": "6f8e612f3e63d29d59116726a770ef19a5caee99adc8dc4026dc4d4d4e571c51"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\skl2-cavity-children.json",
+      "bytes": 2969,
+      "sha256": "78228de4b67b31c03efeeeea02d00eaa10e23354244f29a4b2631d5619cbaad2",
+      "claimed": "78228de4b67b31c03efeeeea02d00eaa10e23354244f29a4b2631d5619cbaad2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\repack.vibe",
+      "bytes": 4062,
+      "sha256": "9e28141427ecd57cd8fd2ca87fbd8e009a036fff3c2ca5203470bf8bf144090a",
+      "claimed": "9e28141427ecd57cd8fd2ca87fbd8e009a036fff3c2ca5203470bf8bf144090a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\source.vibe",
+      "bytes": 327384,
+      "sha256": "5cecbf4a77d40adee58aeeba0bb31aaf344e77131e1fd4b92418f477af9a6dc3",
+      "claimed": "5cecbf4a77d40adee58aeeba0bb31aaf344e77131e1fd4b92418f477af9a6dc3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\element.n3",
+      "bytes": 16132,
+      "sha256": "9e6c79d519f4e95df147a1f3f54623fa87ed60a6cc8090efbd2987abd6e603ab",
+      "claimed": "9e6c79d519f4e95df147a1f3f54623fa87ed60a6cc8090efbd2987abd6e603ab"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\element.q42",
+      "bytes": 10159,
+      "sha256": "3707b914451fcd0727ae8b3d2fd2f310fd0d7c65de6e35923422b24440012533",
+      "claimed": "3707b914451fcd0727ae8b3d2fd2f310fd0d7c65de6e35923422b24440012533"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.q42",
+      "bytes": 10159,
+      "sha256": "7a635eeb2e7adc44a10eeec1e40706fd645cbe63bf04d18ea35a8c1ebc01b969",
+      "claimed": "7a635eeb2e7adc44a10eeec1e40706fd645cbe63bf04d18ea35a8c1ebc01b969"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\element.shacl.ttl",
+      "bytes": 1853,
+      "sha256": "7d304fcb505e22002844d4e94d0f14df6206ebaa3ae74bfd64ca3ce1e4ce8389",
+      "claimed": "7d304fcb505e22002844d4e94d0f14df6206ebaa3ae74bfd64ca3ce1e4ce8389"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\element.shex",
+      "bytes": 509,
+      "sha256": "2d64e7502ee287c7889c379659df39992370964ad2b00bdc0dc18d27b1c9fa55",
+      "claimed": "2d64e7502ee287c7889c379659df39992370964ad2b00bdc0dc18d27b1c9fa55"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\partonomy-rules.n3",
+      "bytes": 597,
+      "sha256": "939db6a9c5a4f736da13ae6e2a73e79391f99704b2724870847108e98dfe866c",
+      "claimed": "939db6a9c5a4f736da13ae6e2a73e79391f99704b2724870847108e98dfe866c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\rights\\authorship.n3",
+      "bytes": 630,
+      "sha256": "56089f5d66a201b72b6b2c1c9146b50f6db7a1490a527cc5575d70059f8d4a8e",
+      "claimed": "56089f5d66a201b72b6b2c1c9146b50f6db7a1490a527cc5575d70059f8d4a8e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\manifest.q42.yaml",
+      "bytes": 4073,
+      "sha256": "0551217dd90c6408b721867939a3e065c33e230758313ece229172a050f3976e",
+      "claimed": "0551217dd90c6408b721867939a3e065c33e230758313ece229172a050f3976e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\species.md",
+      "bytes": 2918,
+      "sha256": "c9ac71fb974e513e436ed843d79115b14fcd3638b32dd718a98e6143e641edbe",
+      "claimed": "c9ac71fb974e513e436ed843d79115b14fcd3638b32dd718a98e6143e641edbe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 307580,
+      "sha256": "7f5c9321e3a7798b2945886a6c157af0941ba376eddce78777ca18db3a2fe477",
+      "claimed": "7f5c9321e3a7798b2945886a6c157af0941ba376eddce78777ca18db3a2fe477"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 221871,
+      "sha256": "cc78796b0654d2b493faf66b12e76e52f5214145ef8dacad1c94892571d9668f",
+      "claimed": "cc78796b0654d2b493faf66b12e76e52f5214145ef8dacad1c94892571d9668f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 258010,
+      "sha256": "8393acc9925c177e1dba93048a9f355804339a5b01003a366c0611c1199c0d20",
+      "claimed": "8393acc9925c177e1dba93048a9f355804339a5b01003a366c0611c1199c0d20"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\section-sources\\fetal-chorionic-villous-capillary-lumen\\produce.log",
+      "bytes": 367,
+      "sha256": "3ba6657002760b4b32e6cb45cce9ae1c76bf2e465bebfe47852d95e241454895",
+      "claimed": "3ba6657002760b4b32e6cb45cce9ae1c76bf2e465bebfe47852d95e241454895"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\section-sources\\fetal-chorionic-villous-capillary-lumen\\source-leaf.hmc",
+      "bytes": 841711,
+      "sha256": "de15deb2f01fe6f6151eae4b12ef9af46dd58b6b47183a556734931cb66121c6",
+      "claimed": "de15deb2f01fe6f6151eae4b12ef9af46dd58b6b47183a556734931cb66121c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\section-sources\\fetal-chorionic-villous-capillary-lumen\\source.vibe",
+      "bytes": 327072,
+      "sha256": "952be355cf4f23d52e199d7bf29a374dac6e64068448a8ba38613ea4254e783a",
+      "claimed": "952be355cf4f23d52e199d7bf29a374dac6e64068448a8ba38613ea4254e783a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\section-sources\\full-wall-fetal-chorionic-villous-capillary-lumen\\produce.log",
+      "bytes": 367,
+      "sha256": "51b5d2989e7bde781d4873263d2dc1a2ab07c36b5e4d3ae20cdd0a97705170c5",
+      "claimed": "51b5d2989e7bde781d4873263d2dc1a2ab07c36b5e4d3ae20cdd0a97705170c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\section-sources\\full-wall-fetal-chorionic-villous-capillary-lumen\\source-leaf.hmc",
+      "bytes": 1071118,
+      "sha256": "51f388237dea00cabd4b316c477dcc0c0604d41a1133d0a848ce38912ee564ea",
+      "claimed": "51f388237dea00cabd4b316c477dcc0c0604d41a1133d0a848ce38912ee564ea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\section-sources\\full-wall-fetal-chorionic-villous-capillary-lumen\\source.vibe",
+      "bytes": 326942,
+      "sha256": "7a1046fb76c95e27c73246e58efc4cb2100918de044403a70a511d0ab338bddf",
+      "claimed": "7a1046fb76c95e27c73246e58efc4cb2100918de044403a70a511d0ab338bddf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\section-sources\\maternal-intervillous-blood-space-lumen\\produce.log",
+      "bytes": 367,
+      "sha256": "3395a807d52c52f45b600fb01424e6c5c60de409487ec15b27b16150815c2e97",
+      "claimed": "3395a807d52c52f45b600fb01424e6c5c60de409487ec15b27b16150815c2e97"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\section-sources\\maternal-intervillous-blood-space-lumen\\source-leaf.hmc",
+      "bytes": 2334291,
+      "sha256": "9149b1b14f57e70c87bcc333011d1e036e20c22072b337269013b1848e60452d",
+      "claimed": "9149b1b14f57e70c87bcc333011d1e036e20c22072b337269013b1848e60452d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\section-sources\\maternal-intervillous-blood-space-lumen\\source.vibe",
+      "bytes": 330850,
+      "sha256": "767ab7e41189be80e445e4bda6bb71728b0f3fc6111a0c82a8ffb53ea3292a92",
+      "claimed": "767ab7e41189be80e445e4bda6bb71728b0f3fc6111a0c82a8ffb53ea3292a92"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\section-sources\\maternal-intervillous-blood-space-lumen\\export\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.10d",
+      "bytes": 611136,
+      "sha256": "2e9f99b928edc94482e25b42f281d5e2cd54411e0d05b84e93cd8941285bee01",
+      "claimed": "2e9f99b928edc94482e25b42f281d5e2cd54411e0d05b84e93cd8941285bee01"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\section-sources\\maternal-intervillous-blood-space-lumen\\export\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.sdfb",
+      "bytes": 374464,
+      "sha256": "e23e0494079b104d9875a1eb5cd2e5885b2e95cdcc23c0ee07d45666d55433e1",
+      "claimed": "e23e0494079b104d9875a1eb5cd2e5885b2e95cdcc23c0ee07d45666d55433e1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\section-sources\\maternal-intervillous-blood-space-lumen\\export\\maternal-intervillous-blood-space-lumen.10d",
+      "bytes": 607488,
+      "sha256": "41c00b9a12352b9aa5c5f73da07fb03940db8d5a20e39ebccec5a1d10005c841",
+      "claimed": "41c00b9a12352b9aa5c5f73da07fb03940db8d5a20e39ebccec5a1d10005c841"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\section-sources\\maternal-intervillous-blood-space-lumen\\export\\maternal-intervillous-blood-space-lumen.sdfb",
+      "bytes": 374464,
+      "sha256": "e23e0494079b104d9875a1eb5cd2e5885b2e95cdcc23c0ee07d45666d55433e1",
+      "claimed": "e23e0494079b104d9875a1eb5cd2e5885b2e95cdcc23c0ee07d45666d55433e1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\section-sources\\maternal-intervillous-blood-space-lumen\\export\\sections\\coronal-cotyledon-tree.json",
+      "bytes": 1272,
+      "sha256": "13e80b707c005cba03cd9d28511bd8eea258ac98c3e349b905ba466f722f1d3a",
+      "claimed": "13e80b707c005cba03cd9d28511bd8eea258ac98c3e349b905ba466f722f1d3a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\section-sources\\maternal-intervillous-blood-space-lumen\\export\\sections\\sagittal-spiral-artery-inflow.json",
+      "bytes": 1269,
+      "sha256": "4e5a7fe4195ba36b7760970d103aeed9da488c8a31483844f535b2dc4c9b8a36",
+      "claimed": "4e5a7fe4195ba36b7760970d103aeed9da488c8a31483844f535b2dc4c9b8a36"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\section-sources\\full-wall-fetal-chorionic-villous-capillary-lumen\\export\\full-wall-fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 478464,
+      "sha256": "8f139e14dde05e9896ce2260727466ee0ee868b5c8a1fb78482db8a7034aa1a0",
+      "claimed": "8f139e14dde05e9896ce2260727466ee0ee868b5c8a1fb78482db8a7034aa1a0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\section-sources\\full-wall-fetal-chorionic-villous-capillary-lumen\\export\\full-wall-fetal-chorionic-villous-capillary-lumen.sdfb",
+      "bytes": 245440,
+      "sha256": "8d4fb2cdd253a0a9e3e6f45e9acc3695ab14d666db1a2e39e2926938865ec602",
+      "claimed": "8d4fb2cdd253a0a9e3e6f45e9acc3695ab14d666db1a2e39e2926938865ec602"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\section-sources\\full-wall-fetal-chorionic-villous-capillary-lumen\\export\\diagnostics\\full-wall-axial-terminal-villi.json",
+      "bytes": 1273,
+      "sha256": "0712956c77d91f734b4c4e0c8c4f1bc580761e149bf34ea97d891d40fb74da76",
+      "claimed": "0712956c77d91f734b4c4e0c8c4f1bc580761e149bf34ea97d891d40fb74da76"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\section-sources\\fetal-chorionic-villous-capillary-lumen\\export\\fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 310336,
+      "sha256": "e42102d6f4cae3856cdf7cb698eab9289f323ef754b286b0ce10461f4eca08a3",
+      "claimed": "e42102d6f4cae3856cdf7cb698eab9289f323ef754b286b0ce10461f4eca08a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\section-sources\\fetal-chorionic-villous-capillary-lumen\\export\\fetal-chorionic-villous-capillary-lumen.sdfb",
+      "bytes": 186688,
+      "sha256": "a202ca76e367648ecb9e47f3653e8953d8c64e72403e9a80380f17894fdee529",
+      "claimed": "a202ca76e367648ecb9e47f3653e8953d8c64e72403e9a80380f17894fdee529"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\section-sources\\fetal-chorionic-villous-capillary-lumen\\export\\sections\\axial-terminal-villi.json",
+      "bytes": 1268,
+      "sha256": "e2672b485cc01f8cbd0bc939addfc1bd65529828006fb0dde1d349e557d4fd22",
+      "claimed": "e2672b485cc01f8cbd0bc939addfc1bd65529828006fb0dde1d349e557d4fd22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-source\\produce.log",
+      "bytes": 359,
+      "sha256": "d3815aeec5ab746a91a78acc441ae5bbab9ad07322858bb46239eaa24f8b38e5",
+      "claimed": "d3815aeec5ab746a91a78acc441ae5bbab9ad07322858bb46239eaa24f8b38e5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-source\\source-leaf.hmc",
+      "bytes": 2466741,
+      "sha256": "4c37ca41ca605bc81e59665c9359bc95fc28110b2542474cba94244eeb5bbdf7",
+      "claimed": "4c37ca41ca605bc81e59665c9359bc95fc28110b2542474cba94244eeb5bbdf7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-source\\source.vibe",
+      "bytes": 329581,
+      "sha256": "fc732f8595d46ac3d856687358341a4602a129c96f769938b496853c0bf3b735",
+      "claimed": "fc732f8595d46ac3d856687358341a4602a129c96f769938b496853c0bf3b735"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-source\\export\\dissection\\basal-attachment-coronal.10d",
+      "bytes": 221312,
+      "sha256": "779a1aab05c24f174a908cc45a74c706c289428bcab1fabe5f94ce38855d76c7",
+      "claimed": "779a1aab05c24f174a908cc45a74c706c289428bcab1fabe5f94ce38855d76c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-source\\export\\dissection\\basal-attachment-coronal.png",
+      "bytes": 16721,
+      "sha256": "ffa35fad201f367c94440fec9c3cd0e37974c109b0a8d57127fa1ef497877372",
+      "claimed": "ffa35fad201f367c94440fec9c3cd0e37974c109b0a8d57127fa1ef497877372"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-source\\export\\dissection\\cotyledon-open-coronal.10d",
+      "bytes": 865024,
+      "sha256": "771a3efd58020e17f8a72a8d49e0f2928fea85dc46f295bda89859da49535fb3",
+      "claimed": "771a3efd58020e17f8a72a8d49e0f2928fea85dc46f295bda89859da49535fb3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-source\\export\\dissection\\cotyledon-open-coronal.png",
+      "bytes": 46580,
+      "sha256": "dd77907d6a0214196f43a966d6b877f40ef49c8c2f1d9ae3457b3880cf3aa56c",
+      "claimed": "dd77907d6a0214196f43a966d6b877f40ef49c8c2f1d9ae3457b3880cf3aa56c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-source\\export\\dissection\\fetal-capillary-cast.10d",
+      "bytes": 13312,
+      "sha256": "072d53943ddaba10b0dce4f99bb826491f981d73f3aca308315c65476ab747ee",
+      "claimed": "072d53943ddaba10b0dce4f99bb826491f981d73f3aca308315c65476ab747ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-source\\export\\dissection\\maternal-blood-cast.10d",
+      "bytes": 189888,
+      "sha256": "22cad05546f7df38dadacfc9361fd95a69baf79edcbdcd6a621ef928996aad9e",
+      "claimed": "22cad05546f7df38dadacfc9361fd95a69baf79edcbdcd6a621ef928996aad9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-source\\export\\dissection\\paired-circulation-coronal.10d",
+      "bytes": 696576,
+      "sha256": "ad07f661511cc7315870f23c762a299baf0c422f9f1c9bbed276bae543816978",
+      "claimed": "ad07f661511cc7315870f23c762a299baf0c422f9f1c9bbed276bae543816978"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-source\\export\\dissection\\paired-circulation-coronal.png",
+      "bytes": 43077,
+      "sha256": "4ea7bb1abf2f81eb0e185321f565929947d9e2cbc7159bb2e8a4a92962720b1d",
+      "claimed": "4ea7bb1abf2f81eb0e185321f565929947d9e2cbc7159bb2e8a4a92962720b1d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-preview\\basal-attachment-coronal\\front-view-assumed.png",
+      "bytes": 103066,
+      "sha256": "32164fb402794fe1d61b1f22e60842086d350619d60275314ddd44d7e215510f",
+      "claimed": "32164fb402794fe1d61b1f22e60842086d350619d60275314ddd44d7e215510f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-preview\\basal-attachment-coronal\\index.html",
+      "bytes": 425390,
+      "sha256": "5fa1ec3f01611feddd9a766cc96a91818622578f661cd6d45ee5d9abf73373bb",
+      "claimed": "5fa1ec3f01611feddd9a766cc96a91818622578f661cd6d45ee5d9abf73373bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-preview\\basal-attachment-coronal\\review-receipt.json",
+      "bytes": 3759,
+      "sha256": "eb99ce47b42a43c32d7e2d5d5dfd1afe53e0d4b40e1cad5c6fee4368875294b5",
+      "claimed": "eb99ce47b42a43c32d7e2d5d5dfd1afe53e0d4b40e1cad5c6fee4368875294b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-preview\\basal-attachment-coronal\\side-view-assumed.png",
+      "bytes": 91223,
+      "sha256": "2ec536f34ebcd84ab4a99b032977a8370cd71544403f851a7a128c318e2ab5fc",
+      "claimed": "2ec536f34ebcd84ab4a99b032977a8370cd71544403f851a7a128c318e2ab5fc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-preview\\basal-attachment-coronal\\three-quarter-view-assumed.png",
+      "bytes": 107799,
+      "sha256": "6ca0e7ace9adceb487dd84301ff080459d5d94ad727488d9acd50f7e6b024780",
+      "claimed": "6ca0e7ace9adceb487dd84301ff080459d5d94ad727488d9acd50f7e6b024780"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-preview\\cotyledon-open-coronal\\front-view-assumed.png",
+      "bytes": 156989,
+      "sha256": "95733a6a841bfb73d306faac8364935aac9189915536169b753848c553265ccc",
+      "claimed": "95733a6a841bfb73d306faac8364935aac9189915536169b753848c553265ccc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-preview\\cotyledon-open-coronal\\index.html",
+      "bytes": 598347,
+      "sha256": "27d2dcddb2819830b31fb2582b7981a883387fc7c8448b50716810398e3dd990",
+      "claimed": "27d2dcddb2819830b31fb2582b7981a883387fc7c8448b50716810398e3dd990"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-preview\\cotyledon-open-coronal\\review-receipt.json",
+      "bytes": 3753,
+      "sha256": "63a0760785702fa20c3799e1fc760a5b28ee06ef145d4da58ca266ba31dd4efd",
+      "claimed": "63a0760785702fa20c3799e1fc760a5b28ee06ef145d4da58ca266ba31dd4efd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-preview\\cotyledon-open-coronal\\side-view-assumed.png",
+      "bytes": 111997,
+      "sha256": "465a28554743e791eb4d66b1bce9b69b3bd11552c544dfee6e2990782f5e260b",
+      "claimed": "465a28554743e791eb4d66b1bce9b69b3bd11552c544dfee6e2990782f5e260b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-preview\\cotyledon-open-coronal\\three-quarter-view-assumed.png",
+      "bytes": 162827,
+      "sha256": "06bfbf9fb218fc9a6ca4bf9ce85b8aea91579c63c8b79f68f887d74ac26b0c06",
+      "claimed": "06bfbf9fb218fc9a6ca4bf9ce85b8aea91579c63c8b79f68f887d74ac26b0c06"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-preview\\paired-circulation-coronal\\front-view-assumed.png",
+      "bytes": 221221,
+      "sha256": "32b1156f64875ce6499cfeed896ea4ddddcf031ad21a400540f4c58822264375",
+      "claimed": "32b1156f64875ce6499cfeed896ea4ddddcf031ad21a400540f4c58822264375"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-preview\\paired-circulation-coronal\\index.html",
+      "bytes": 738632,
+      "sha256": "bd9366c4c40667474893ee6141a052194de78064173e0e66b820e941330ac6d5",
+      "claimed": "bd9366c4c40667474893ee6141a052194de78064173e0e66b820e941330ac6d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-preview\\paired-circulation-coronal\\review-receipt.json",
+      "bytes": 3755,
+      "sha256": "515e4a38393f4612c61541b961ef3a012960624b55019ecb5715dfa0921a4c0e",
+      "claimed": "515e4a38393f4612c61541b961ef3a012960624b55019ecb5715dfa0921a4c0e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-preview\\paired-circulation-coronal\\side-view-assumed.png",
+      "bytes": 98743,
+      "sha256": "7e233b256df18f1007ab6cd4e831a8af72b975daed1a3960956e9aa843d2d048",
+      "claimed": "7e233b256df18f1007ab6cd4e831a8af72b975daed1a3960956e9aa843d2d048"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\dissection-preview\\paired-circulation-coronal\\three-quarter-view-assumed.png",
+      "bytes": 217053,
+      "sha256": "0910230b9e77fa306b57d0f021539fdedc12e478ab249416c0b3005de18e00e0",
+      "claimed": "0910230b9e77fa306b57d0f021539fdedc12e478ab249416c0b3005de18e00e0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\geometry-probe\\produce.log",
+      "bytes": 367,
+      "sha256": "de7a37dc8913684f3c4a14da90df4d5a69897c4eb2275a94931a7531fb4d086e",
+      "claimed": "de7a37dc8913684f3c4a14da90df4d5a69897c4eb2275a94931a7531fb4d086e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\geometry-probe\\source-leaf.hmc",
+      "bytes": 995483,
+      "sha256": "8671a366cdbe0c1910b4fbd46c15073db731fd2c364112af57f008f7f5fe5fff",
+      "claimed": "8671a366cdbe0c1910b4fbd46c15073db731fd2c364112af57f008f7f5fe5fff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\geometry-probe\\source.vibe",
+      "bytes": 327362,
+      "sha256": "8f48fccf22b90cf9554a1f3fd009812c472f7bdb312f6be889be8745f8dfedf0",
+      "claimed": "8f48fccf22b90cf9554a1f3fd009812c472f7bdb312f6be889be8745f8dfedf0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\geometry-probe\\export\\chamber-open.10d",
+      "bytes": 82624,
+      "sha256": "64a5a8ee3f631485d822ed425a9b97787334fc6f4a826f8ddd1c7e08f58b2602",
+      "claimed": "64a5a8ee3f631485d822ed425a9b97787334fc6f4a826f8ddd1c7e08f58b2602"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\geometry-probe\\export\\fetal-cutter.10d",
+      "bytes": 13248,
+      "sha256": "c5f1bd580435df81aae6298e48f58b96907e0690d5fe9fb0c934033a4ea6fbf6",
+      "claimed": "c5f1bd580435df81aae6298e48f58b96907e0690d5fe9fb0c934033a4ea6fbf6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\geometry-probe\\export\\maternal-chamber.10d",
+      "bytes": 189888,
+      "sha256": "4408d4a2228dadd6d531eb5275a21012490a8dea11ca88276a92309539c252db",
+      "claimed": "4408d4a2228dadd6d531eb5275a21012490a8dea11ca88276a92309539c252db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\geometry-probe\\export\\villous-wall.10d",
+      "bytes": 122560,
+      "sha256": "d920f374da3c7763d0493119b97b647c6489ed424af29f6da1c86d6a14ee729f",
+      "claimed": "d920f374da3c7763d0493119b97b647c6489ed424af29f6da1c86d6a14ee729f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\geometry-probe\\export\\wall-mesh.10d",
+      "bytes": 232000,
+      "sha256": "d4d1235babf2c636c7a9a504e50b34a959dcc2d15f73f371edcfefd03d555d3d",
+      "claimed": "d4d1235babf2c636c7a9a504e50b34a959dcc2d15f73f371edcfefd03d555d3d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\export\\sections\\axial-terminal-villi.json",
+      "bytes": 1268,
+      "sha256": "e2672b485cc01f8cbd0bc939addfc1bd65529828006fb0dde1d349e557d4fd22",
+      "claimed": "e2672b485cc01f8cbd0bc939addfc1bd65529828006fb0dde1d349e557d4fd22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\export\\sections\\coronal-cotyledon-tree.json",
+      "bytes": 1272,
+      "sha256": "13e80b707c005cba03cd9d28511bd8eea258ac98c3e349b905ba466f722f1d3a",
+      "claimed": "13e80b707c005cba03cd9d28511bd8eea258ac98c3e349b905ba466f722f1d3a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\export\\sections\\sagittal-spiral-artery-inflow.json",
+      "bytes": 1269,
+      "sha256": "4e5a7fe4195ba36b7760970d103aeed9da488c8a31483844f535b2dc4c9b8a36",
+      "claimed": "4e5a7fe4195ba36b7760970d103aeed9da488c8a31483844f535b2dc4c9b8a36"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\export\\diagnostics\\full-wall-axial-terminal-villi.json",
+      "bytes": 1273,
+      "sha256": "0712956c77d91f734b4c4e0c8c4f1bc580761e149bf34ea97d891d40fb74da76",
+      "claimed": "0712956c77d91f734b4c4e0c8c4f1bc580761e149bf34ea97d891d40fb74da76"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\export\\dissection\\basal-attachment-coronal.10d",
+      "bytes": 221312,
+      "sha256": "779a1aab05c24f174a908cc45a74c706c289428bcab1fabe5f94ce38855d76c7",
+      "claimed": "779a1aab05c24f174a908cc45a74c706c289428bcab1fabe5f94ce38855d76c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\export\\dissection\\basal-attachment-coronal.png",
+      "bytes": 16721,
+      "sha256": "ffa35fad201f367c94440fec9c3cd0e37974c109b0a8d57127fa1ef497877372",
+      "claimed": "ffa35fad201f367c94440fec9c3cd0e37974c109b0a8d57127fa1ef497877372"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\export\\dissection\\cotyledon-open-coronal.10d",
+      "bytes": 865024,
+      "sha256": "771a3efd58020e17f8a72a8d49e0f2928fea85dc46f295bda89859da49535fb3",
+      "claimed": "771a3efd58020e17f8a72a8d49e0f2928fea85dc46f295bda89859da49535fb3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\export\\dissection\\cotyledon-open-coronal.png",
+      "bytes": 46580,
+      "sha256": "dd77907d6a0214196f43a966d6b877f40ef49c8c2f1d9ae3457b3880cf3aa56c",
+      "claimed": "dd77907d6a0214196f43a966d6b877f40ef49c8c2f1d9ae3457b3880cf3aa56c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\export\\dissection\\fetal-capillary-cast.10d",
+      "bytes": 13312,
+      "sha256": "072d53943ddaba10b0dce4f99bb826491f981d73f3aca308315c65476ab747ee",
+      "claimed": "072d53943ddaba10b0dce4f99bb826491f981d73f3aca308315c65476ab747ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\export\\dissection\\maternal-blood-cast.10d",
+      "bytes": 189888,
+      "sha256": "22cad05546f7df38dadacfc9361fd95a69baf79edcbdcd6a621ef928996aad9e",
+      "claimed": "22cad05546f7df38dadacfc9361fd95a69baf79edcbdcd6a621ef928996aad9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\export\\dissection\\paired-circulation-coronal.10d",
+      "bytes": 696576,
+      "sha256": "ad07f661511cc7315870f23c762a299baf0c422f9f1c9bbed276bae543816978",
+      "claimed": "ad07f661511cc7315870f23c762a299baf0c422f9f1c9bbed276bae543816978"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\export\\dissection\\paired-circulation-coronal.png",
+      "bytes": 43077,
+      "sha256": "4ea7bb1abf2f81eb0e185321f565929947d9e2cbc7159bb2e8a4a92962720b1d",
+      "claimed": "4ea7bb1abf2f81eb0e185321f565929947d9e2cbc7159bb2e8a4a92962720b1d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\export\\maternal-intervillous-blood-space-lumen.10d",
+      "bytes": 607488,
+      "sha256": "41c00b9a12352b9aa5c5f73da07fb03940db8d5a20e39ebccec5a1d10005c841",
+      "claimed": "41c00b9a12352b9aa5c5f73da07fb03940db8d5a20e39ebccec5a1d10005c841"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\export\\maternal-intervillous-blood-space-lumen.sdfb",
+      "bytes": 374464,
+      "sha256": "e23e0494079b104d9875a1eb5cd2e5885b2e95cdcc23c0ee07d45666d55433e1",
+      "claimed": "e23e0494079b104d9875a1eb5cd2e5885b2e95cdcc23c0ee07d45666d55433e1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\export\\full-wall-fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 478464,
+      "sha256": "8f139e14dde05e9896ce2260727466ee0ee868b5c8a1fb78482db8a7034aa1a0",
+      "claimed": "8f139e14dde05e9896ce2260727466ee0ee868b5c8a1fb78482db8a7034aa1a0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\export\\full-wall-fetal-chorionic-villous-capillary-lumen.sdfb",
+      "bytes": 245440,
+      "sha256": "8d4fb2cdd253a0a9e3e6f45e9acc3695ab14d666db1a2e39e2926938865ec602",
+      "claimed": "8d4fb2cdd253a0a9e3e6f45e9acc3695ab14d666db1a2e39e2926938865ec602"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\export\\fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 310336,
+      "sha256": "e42102d6f4cae3856cdf7cb698eab9289f323ef754b286b0ce10461f4eca08a3",
+      "claimed": "e42102d6f4cae3856cdf7cb698eab9289f323ef754b286b0ce10461f4eca08a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\export\\fetal-chorionic-villous-capillary-lumen.sdfb",
+      "bytes": 186688,
+      "sha256": "a202ca76e367648ecb9e47f3653e8953d8c64e72403e9a80380f17894fdee529",
+      "claimed": "a202ca76e367648ecb9e47f3653e8953d8c64e72403e9a80380f17894fdee529"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-probe-b\\source-leaf.hmc",
+      "bytes": 999581,
+      "sha256": "97c6e1c453ebf4e6581a9cca395de436b510fa322f0a3441c3d6938b542dc39f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.hmc",
+      "bytes": 10405988,
+      "sha256": "63e29365767e16926ec9e5125d308634f2aa04779cff9a5393fda88350ab0183"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\dissection-source\\source-leaf.hmc",
+      "bytes": 1540048,
+      "sha256": "067391de35b2bb650af11df83b06a8e217b1a51b15b14cbce104b7895f452a1d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\strict\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.hmc",
+      "bytes": 10405988,
+      "sha256": "63e29365767e16926ec9e5125d308634f2aa04779cff9a5393fda88350ab0183"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\section-sources\\fetal-chorionic-villous-capillary-lumen\\source-leaf.hmc",
+      "bytes": 673767,
+      "sha256": "56629cb00fb2131cd15825280372a285e175e4430d3d95254f23d9b86faa95e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\section-sources\\full-wall-fetal-chorionic-villous-capillary-lumen\\source-leaf.hmc",
+      "bytes": 808969,
+      "sha256": "84d09945e08565a735bdf2e7a36458374bb6d5b93b79a58dc94a1000f9ccc511"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\section-sources\\maternal-intervillous-blood-space-lumen\\source-leaf.hmc",
+      "bytes": 1986138,
+      "sha256": "553569f79a56d4fbabe0153010a98843f4fc44ebd6ee9b727d803448ab2e62cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.hmc",
+      "bytes": 10389621,
+      "sha256": "b92094fa7bc9fde81a23e0104f4eec24890e9741f7b0aab2d7356efb62f4197b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\dissection-source\\source-leaf.hmc",
+      "bytes": 1540048,
+      "sha256": "067391de35b2bb650af11df83b06a8e217b1a51b15b14cbce104b7895f452a1d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\strict\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.hmc",
+      "bytes": 10389621,
+      "sha256": "b92094fa7bc9fde81a23e0104f4eec24890e9741f7b0aab2d7356efb62f4197b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\section-sources\\fetal-chorionic-villous-capillary-lumen\\source-leaf.hmc",
+      "bytes": 665580,
+      "sha256": "54d41207482d3f171eccae7e1f191745490d38f6bb339697a7fb9c326f4d9146"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\section-sources\\full-wall-fetal-chorionic-villous-capillary-lumen\\source-leaf.hmc",
+      "bytes": 808973,
+      "sha256": "39c7dba35ec8d15a5956c28caec9d91ce27226b8069bbda79e57454026e936d9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\section-sources\\maternal-intervillous-blood-space-lumen\\source-leaf.hmc",
+      "bytes": 1986138,
+      "sha256": "553569f79a56d4fbabe0153010a98843f4fc44ebd6ee9b727d803448ab2e62cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-e\\native-field-1\\source-leaf.hmc",
+      "bytes": 808973,
+      "sha256": "39c7dba35ec8d15a5956c28caec9d91ce27226b8069bbda79e57454026e936d9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-e\\native-field-2\\source-leaf.hmc",
+      "bytes": 665580,
+      "sha256": "54d41207482d3f171eccae7e1f191745490d38f6bb339697a7fb9c326f4d9146"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-d\\native-field-0\\source-leaf.hmc",
+      "bytes": 1986138,
+      "sha256": "553569f79a56d4fbabe0153010a98843f4fc44ebd6ee9b727d803448ab2e62cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-d\\native-field-1\\source-leaf.hmc",
+      "bytes": 808969,
+      "sha256": "84d09945e08565a735bdf2e7a36458374bb6d5b93b79a58dc94a1000f9ccc511"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-d\\native-field-2\\source-leaf.hmc",
+      "bytes": 673767,
+      "sha256": "56629cb00fb2131cd15825280372a285e175e4430d3d95254f23d9b86faa95e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-c\\native-field-0\\source-leaf.hmc",
+      "bytes": 1986140,
+      "sha256": "f7153bae2bddb791552ba3e1cf3c93b919a8f189a4a38e92616390cfe2a508f0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-c\\native-field-1\\source-leaf.hmc",
+      "bytes": 808962,
+      "sha256": "be32d88badb2894b10f285ec50f79b02fb44efb5c57426aa7511d62c8d33d51e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-c\\native-field-2\\source-leaf.hmc",
+      "bytes": 673777,
+      "sha256": "d9a26941caca119ce9b44e7280da34eb8cc0dc7630fcaee08d0cc60ad6dc7f72"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-b\\native-dissection-attempt-a\\source-leaf.hmc",
+      "bytes": 1535948,
+      "sha256": "289da1157c1cfc447b427cdc563d1c585d5f9d68fba78aa23f207b5de28621ce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-b\\native-field-0\\source-leaf.hmc",
+      "bytes": 1982046,
+      "sha256": "944d3c258924ccb377b6ef6821925fc430ab3bf27904a7f7158630b613976ea3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-b\\native-field-1\\source-leaf.hmc",
+      "bytes": 804870,
+      "sha256": "d08dfab9ec3bd530fddf770c1b6427b23cd86531acac7e2ab414a3b9fb2e720c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-b\\native-field-2\\source-leaf.hmc",
+      "bytes": 677868,
+      "sha256": "1bc365ba6220a6d23dca2857efb8b9d526f06db1d221cf6b72bbee3d8e8fe92f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-a\\native-field-0\\source-leaf.hmc",
+      "bytes": 1982041,
+      "sha256": "ad34a52efb67a18b259d3eb39fb3d4593b55510725875d338dc0b2f7e83f2efc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-a\\native-field-1\\source-leaf.hmc",
+      "bytes": 804863,
+      "sha256": "f1225fbe6898364deb2022e4ac9c3d7ae2d3bdb1fd9b2f852b363306dc09ca29"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-a\\native-field-2\\source-leaf.hmc",
+      "bytes": 677864,
+      "sha256": "1942fab6e9b17ccdb36e2ba64a7575c3047eb2e83f8c7d33f22c75524410bd5e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\probe-c\\geometry-probe\\source-leaf.hmc",
+      "bytes": 532661,
+      "sha256": "44cccaae502c3156f54dbce4929d6f5442251a94b29e87d63308a28580c83fbb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\probe-b\\geometry-probe\\source-leaf.hmc",
+      "bytes": 811186,
+      "sha256": "f88d5f58f5d24f872314b1e3d522311a1f41dba52dade94774a058919a5b9792"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\probe-a\\geometry-probe\\source-leaf.hmc",
+      "bytes": 479413,
+      "sha256": "48f6078cb385bcbaf784ccb2d7bab31768e9edf2f49f9fb3d6fcc07113ee6df1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-b\\dissection\\source-leaf.hmc",
+      "bytes": 2466741,
+      "sha256": "4c37ca41ca605bc81e59665c9359bc95fc28110b2542474cba94244eeb5bbdf7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-b\\geometry-probe\\source-leaf.hmc",
+      "bytes": 995483,
+      "sha256": "8671a366cdbe0c1910b4fbd46c15073db731fd2c364112af57f008f7f5fe5fff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-b\\native-field-0\\source-leaf.hmc",
+      "bytes": 2334291,
+      "sha256": "9149b1b14f57e70c87bcc333011d1e036e20c22072b337269013b1848e60452d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-b\\native-field-1\\source-leaf.hmc",
+      "bytes": 1071118,
+      "sha256": "51f388237dea00cabd4b316c477dcc0c0604d41a1133d0a848ce38912ee564ea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-b\\native-field-2\\source-leaf.hmc",
+      "bytes": 841711,
+      "sha256": "de15deb2f01fe6f6151eae4b12ef9af46dd58b6b47183a556734931cb66121c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-a\\dissection\\source-leaf.hmc",
+      "bytes": 2466735,
+      "sha256": "2189f67c6a30a5f10c112463e58b29323209dfbdb2e8f6b41e51cd7c410e1bcb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-a\\native-field-0\\source-leaf.hmc",
+      "bytes": 2334296,
+      "sha256": "fee3e8c8d362b69f4c6196d4dbfa0a73f2a34790f6a97412831760b554cce30e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-a\\native-field-1\\source-leaf.hmc",
+      "bytes": 1071112,
+      "sha256": "ba2db2a4b981eb8be57d639e4dc9ddc9c4a5aa8fedd9ac0ea063e141ecb52bce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-a\\native-field-2\\source-leaf.hmc",
+      "bytes": 841705,
+      "sha256": "f66441ea28c866ecb149f91abcfc4bf2b21339556bd77f3abd0a05a6f7e15526"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\export\\fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 302080,
+      "sha256": "2c159104aedfd24a1b4290829dde8939775306a830d44009acb9c7fefac1647c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\export\\full-wall-fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 395456,
+      "sha256": "a8ba44fc5867498e2f4cf8573158c5f29c724386462e0fa4624c85a23e00d1eb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\export\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.10d",
+      "bytes": 528128,
+      "sha256": "6bb0077d404028ad8c9cbeb513f4d9a929d7396af56f4045bdea71c274711301"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\export\\maternal-intervillous-blood-space-lumen.10d",
+      "bytes": 524480,
+      "sha256": "33028ec1546e227e86793ffcf920665a207c2672eccca392d87a5a8f6a762db3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\strict\\export\\fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 302080,
+      "sha256": "2c159104aedfd24a1b4290829dde8939775306a830d44009acb9c7fefac1647c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\strict\\export\\full-wall-fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 395456,
+      "sha256": "a8ba44fc5867498e2f4cf8573158c5f29c724386462e0fa4624c85a23e00d1eb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\strict\\export\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.10d",
+      "bytes": 528128,
+      "sha256": "6bb0077d404028ad8c9cbeb513f4d9a929d7396af56f4045bdea71c274711301"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\strict\\export\\maternal-intervillous-blood-space-lumen.10d",
+      "bytes": 524480,
+      "sha256": "33028ec1546e227e86793ffcf920665a207c2672eccca392d87a5a8f6a762db3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\strict\\export\\dissection\\cotyledon-open-coronal.10d",
+      "bytes": 640000,
+      "sha256": "542cdda938e7aa4605933be319ee2b09e6dbaf4ed6c943ea65d11cf5736d6ccd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\strict\\export\\dissection\\fetal-capillary-cast.10d",
+      "bytes": 13312,
+      "sha256": "072d53943ddaba10b0dce4f99bb826491f981d73f3aca308315c65476ab747ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\strict\\export\\dissection\\maternal-blood-cast.10d",
+      "bytes": 119232,
+      "sha256": "3966c0e9426fb42d9d01546dd765ee9cd2615903added8008c26ebd1b31cb119"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\strict\\export\\dissection\\paired-circulation-coronal.10d",
+      "bytes": 489408,
+      "sha256": "859fd80722ed84926e9d3d37805cfb026d0361b437bc8bb58734decb3094ef98"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\section-sources\\maternal-intervillous-blood-space-lumen\\export\\maternal-intervillous-blood-space-lumen.10d",
+      "bytes": 524480,
+      "sha256": "33028ec1546e227e86793ffcf920665a207c2672eccca392d87a5a8f6a762db3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\section-sources\\full-wall-fetal-chorionic-villous-capillary-lumen\\export\\full-wall-fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 395456,
+      "sha256": "a8ba44fc5867498e2f4cf8573158c5f29c724386462e0fa4624c85a23e00d1eb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\section-sources\\fetal-chorionic-villous-capillary-lumen\\export\\fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 302080,
+      "sha256": "2c159104aedfd24a1b4290829dde8939775306a830d44009acb9c7fefac1647c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\export\\dissection\\cotyledon-open-coronal.10d",
+      "bytes": 640000,
+      "sha256": "542cdda938e7aa4605933be319ee2b09e6dbaf4ed6c943ea65d11cf5736d6ccd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\export\\dissection\\fetal-capillary-cast.10d",
+      "bytes": 13312,
+      "sha256": "072d53943ddaba10b0dce4f99bb826491f981d73f3aca308315c65476ab747ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\export\\dissection\\maternal-blood-cast.10d",
+      "bytes": 119232,
+      "sha256": "3966c0e9426fb42d9d01546dd765ee9cd2615903added8008c26ebd1b31cb119"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\export\\dissection\\paired-circulation-coronal.10d",
+      "bytes": 489408,
+      "sha256": "859fd80722ed84926e9d3d37805cfb026d0361b437bc8bb58734decb3094ef98"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\dissection-source\\export\\dissection\\cotyledon-open-coronal.10d",
+      "bytes": 640000,
+      "sha256": "542cdda938e7aa4605933be319ee2b09e6dbaf4ed6c943ea65d11cf5736d6ccd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\dissection-source\\export\\dissection\\fetal-capillary-cast.10d",
+      "bytes": 13312,
+      "sha256": "072d53943ddaba10b0dce4f99bb826491f981d73f3aca308315c65476ab747ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\dissection-source\\export\\dissection\\maternal-blood-cast.10d",
+      "bytes": 119232,
+      "sha256": "3966c0e9426fb42d9d01546dd765ee9cd2615903added8008c26ebd1b31cb119"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\dissection-source\\export\\dissection\\paired-circulation-coronal.10d",
+      "bytes": 489408,
+      "sha256": "859fd80722ed84926e9d3d37805cfb026d0361b437bc8bb58734decb3094ef98"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\export\\fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 294400,
+      "sha256": "9b743d00efe1588a438c1047d7d07db5c7a238fad2aca56bba19c6c9254d44c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\export\\full-wall-fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 395456,
+      "sha256": "a8ba44fc5867498e2f4cf8573158c5f29c724386462e0fa4624c85a23e00d1eb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\export\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.10d",
+      "bytes": 528128,
+      "sha256": "6bb0077d404028ad8c9cbeb513f4d9a929d7396af56f4045bdea71c274711301"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\export\\maternal-intervillous-blood-space-lumen.10d",
+      "bytes": 524480,
+      "sha256": "33028ec1546e227e86793ffcf920665a207c2672eccca392d87a5a8f6a762db3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\strict\\export\\fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 294400,
+      "sha256": "9b743d00efe1588a438c1047d7d07db5c7a238fad2aca56bba19c6c9254d44c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\strict\\export\\full-wall-fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 395456,
+      "sha256": "a8ba44fc5867498e2f4cf8573158c5f29c724386462e0fa4624c85a23e00d1eb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\strict\\export\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.10d",
+      "bytes": 528128,
+      "sha256": "6bb0077d404028ad8c9cbeb513f4d9a929d7396af56f4045bdea71c274711301"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\strict\\export\\maternal-intervillous-blood-space-lumen.10d",
+      "bytes": 524480,
+      "sha256": "33028ec1546e227e86793ffcf920665a207c2672eccca392d87a5a8f6a762db3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\strict\\export\\dissection\\cotyledon-open-coronal.10d",
+      "bytes": 640000,
+      "sha256": "542cdda938e7aa4605933be319ee2b09e6dbaf4ed6c943ea65d11cf5736d6ccd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\strict\\export\\dissection\\fetal-capillary-cast.10d",
+      "bytes": 13312,
+      "sha256": "072d53943ddaba10b0dce4f99bb826491f981d73f3aca308315c65476ab747ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\strict\\export\\dissection\\maternal-blood-cast.10d",
+      "bytes": 119232,
+      "sha256": "3966c0e9426fb42d9d01546dd765ee9cd2615903added8008c26ebd1b31cb119"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\strict\\export\\dissection\\paired-circulation-coronal.10d",
+      "bytes": 489408,
+      "sha256": "859fd80722ed84926e9d3d37805cfb026d0361b437bc8bb58734decb3094ef98"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\section-sources\\maternal-intervillous-blood-space-lumen\\export\\maternal-intervillous-blood-space-lumen.10d",
+      "bytes": 524480,
+      "sha256": "33028ec1546e227e86793ffcf920665a207c2672eccca392d87a5a8f6a762db3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\section-sources\\full-wall-fetal-chorionic-villous-capillary-lumen\\export\\full-wall-fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 395456,
+      "sha256": "a8ba44fc5867498e2f4cf8573158c5f29c724386462e0fa4624c85a23e00d1eb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\section-sources\\fetal-chorionic-villous-capillary-lumen\\export\\fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 294400,
+      "sha256": "9b743d00efe1588a438c1047d7d07db5c7a238fad2aca56bba19c6c9254d44c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\export\\dissection\\cotyledon-open-coronal.10d",
+      "bytes": 640000,
+      "sha256": "542cdda938e7aa4605933be319ee2b09e6dbaf4ed6c943ea65d11cf5736d6ccd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\export\\dissection\\fetal-capillary-cast.10d",
+      "bytes": 13312,
+      "sha256": "072d53943ddaba10b0dce4f99bb826491f981d73f3aca308315c65476ab747ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\export\\dissection\\maternal-blood-cast.10d",
+      "bytes": 119232,
+      "sha256": "3966c0e9426fb42d9d01546dd765ee9cd2615903added8008c26ebd1b31cb119"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\export\\dissection\\paired-circulation-coronal.10d",
+      "bytes": 489408,
+      "sha256": "859fd80722ed84926e9d3d37805cfb026d0361b437bc8bb58734decb3094ef98"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\dissection-source\\export\\dissection\\cotyledon-open-coronal.10d",
+      "bytes": 640000,
+      "sha256": "542cdda938e7aa4605933be319ee2b09e6dbaf4ed6c943ea65d11cf5736d6ccd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\dissection-source\\export\\dissection\\fetal-capillary-cast.10d",
+      "bytes": 13312,
+      "sha256": "072d53943ddaba10b0dce4f99bb826491f981d73f3aca308315c65476ab747ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\dissection-source\\export\\dissection\\maternal-blood-cast.10d",
+      "bytes": 119232,
+      "sha256": "3966c0e9426fb42d9d01546dd765ee9cd2615903added8008c26ebd1b31cb119"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\dissection-source\\export\\dissection\\paired-circulation-coronal.10d",
+      "bytes": 489408,
+      "sha256": "859fd80722ed84926e9d3d37805cfb026d0361b437bc8bb58734decb3094ef98"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-e\\native-field-2\\export\\fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 294400,
+      "sha256": "9b743d00efe1588a438c1047d7d07db5c7a238fad2aca56bba19c6c9254d44c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-e\\native-field-1\\export\\full-wall-fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 395456,
+      "sha256": "a8ba44fc5867498e2f4cf8573158c5f29c724386462e0fa4624c85a23e00d1eb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-d\\native-field-2\\export\\fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 302080,
+      "sha256": "2c159104aedfd24a1b4290829dde8939775306a830d44009acb9c7fefac1647c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-d\\native-field-1\\export\\full-wall-fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 395456,
+      "sha256": "a8ba44fc5867498e2f4cf8573158c5f29c724386462e0fa4624c85a23e00d1eb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-d\\native-field-0\\export\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.10d",
+      "bytes": 528128,
+      "sha256": "6bb0077d404028ad8c9cbeb513f4d9a929d7396af56f4045bdea71c274711301"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-d\\native-field-0\\export\\maternal-intervillous-blood-space-lumen.10d",
+      "bytes": 524480,
+      "sha256": "33028ec1546e227e86793ffcf920665a207c2672eccca392d87a5a8f6a762db3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-c\\native-field-2\\export\\fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 302080,
+      "sha256": "60b341314b9989819f87778dd800282c4d2f196d18da25f08a8c507c83fc8303"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-c\\native-field-1\\export\\full-wall-fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 395456,
+      "sha256": "a1b00b5d881ff570073df048491d8f7ae9c6be504b30228e08274067331eee57"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-c\\native-field-0\\export\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.10d",
+      "bytes": 528128,
+      "sha256": "a85ed46212ee01187e7e7fc3cf28b9c05da29cb8f2aa8867575a389bff966eca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-c\\native-field-0\\export\\maternal-intervillous-blood-space-lumen.10d",
+      "bytes": 524480,
+      "sha256": "eace59874dfc52e18d9883cbcbb68cf4d97b83e6430526097e676d5c4263af07"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-b\\native-field-2\\export\\fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 303232,
+      "sha256": "a02ae560eb532179e69c63db479eb0deedf034fa0d69883892e18993be29fb4c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-b\\native-field-1\\export\\full-wall-fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 395456,
+      "sha256": "9d47b4ecebe7b36b06e4f2a56a39ed34b14358cff4ba51f58bfff3906da64a0a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-b\\native-field-0\\export\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.10d",
+      "bytes": 528128,
+      "sha256": "c461a59158ba3f141da872dfdca60a3623fb9c315f04fc4da6afd1b2777050d7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-b\\native-field-0\\export\\maternal-intervillous-blood-space-lumen.10d",
+      "bytes": 524480,
+      "sha256": "20a268eaf13682dfe09ab8a681cc1547bb358f135559f08c81c5a5c53344ab2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-b\\native-dissection-attempt-a\\export\\dissection\\cotyledon-open-coronal.10d",
+      "bytes": 640000,
+      "sha256": "dd1b7ced68520821994624bf820c461caa06159b90ae300f80d61fb0a9a71bf7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-b\\native-dissection-attempt-a\\export\\dissection\\fetal-capillary-cast.10d",
+      "bytes": 13312,
+      "sha256": "d4e9c6d59dd7b2aca1c84009d0124925b6923c39e1b5b9f7713dcad28e094504"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-b\\native-dissection-attempt-a\\export\\dissection\\maternal-blood-cast.10d",
+      "bytes": 119232,
+      "sha256": "bea31954f499873846b549d08112d6f4c286e04dadc76e5e4ca9d9091b4cdb6f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-b\\native-dissection-attempt-a\\export\\dissection\\paired-circulation-coronal.10d",
+      "bytes": 489408,
+      "sha256": "eaa4abba375f06fec7101b9002b7ff35ce19a9cb83887a97a3eaaefdba7f67ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-a\\native-field-2\\export\\fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 303232,
+      "sha256": "5bba7219a2732903a4d46e02112cdbb3310ce4977119b8e4109ad141db47991d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-a\\native-field-1\\export\\full-wall-fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 395456,
+      "sha256": "0e71364bda5ad5d73626e13bbcd924fea9053783f58eb35f3807824d02d6731c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-a\\native-field-0\\export\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.10d",
+      "bytes": 528128,
+      "sha256": "6627eb6bfd27c5565e9aab3eeef77779453a980a373541aa881e9878ce189cc2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-a\\native-field-0\\export\\maternal-intervillous-blood-space-lumen.10d",
+      "bytes": 524480,
+      "sha256": "5de35d15ed2fd25f0ba09798574408aca449c88b4ed5ca7bf8fb68c37fd209df"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\probe-c\\geometry-probe\\export\\anatomy.10d",
+      "bytes": 148928,
+      "sha256": "f55dc6bd0639e2b503eafac633ca9de8707c11e81d2411cc6b213e7887cdfbe8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\probe-c\\geometry-probe\\export\\cotyledon-wall.10d",
+      "bytes": 67200,
+      "sha256": "a11befd47937e9a2426574bfdc4fb53069162dabf44a3022dc3869fe464091c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\probe-c\\geometry-probe\\export\\fetal-capillary-cast.10d",
+      "bytes": 13312,
+      "sha256": "c9ba829272629b850b3f517146e394141ce0f83155f30ca2fbcb0b8067e6060d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\probe-c\\geometry-probe\\export\\maternal-blood-cast.10d",
+      "bytes": 40000,
+      "sha256": "4a7a0253c286fcd3acea2378c50f4cabe47618eeca795de19fd34a24f921ea23"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\probe-c\\geometry-probe\\export\\villous-wall.10d",
+      "bytes": 92416,
+      "sha256": "f8f59814a7e5fb65bdd1a459e114cfd9a602bcee7b4ca442bd7893dd93b43195"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\probe-b\\geometry-probe\\export\\anatomy.10d",
+      "bytes": 241728,
+      "sha256": "b79113a9eb082312298ea3fcd4b3e20b049e34b077c603fad5765007ee271ad5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\probe-b\\geometry-probe\\export\\cotyledon-wall.10d",
+      "bytes": 67200,
+      "sha256": "a11befd47937e9a2426574bfdc4fb53069162dabf44a3022dc3869fe464091c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\probe-b\\geometry-probe\\export\\fetal-capillary-cast.10d",
+      "bytes": 13312,
+      "sha256": "c9ba829272629b850b3f517146e394141ce0f83155f30ca2fbcb0b8067e6060d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\probe-b\\geometry-probe\\export\\maternal-blood-cast.10d",
+      "bytes": 40000,
+      "sha256": "4a7a0253c286fcd3acea2378c50f4cabe47618eeca795de19fd34a24f921ea23"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\probe-b\\geometry-probe\\export\\villous-wall.10d",
+      "bytes": 196992,
+      "sha256": "4ac0dfd23c5386fc23a18543afb173af0fb142b8c49cbb3cdbed5630ea70b18f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\probe-a\\geometry-probe\\export\\anatomy.10d",
+      "bytes": 130752,
+      "sha256": "cf0e08a4c124a39439915920e254aadc0abb0e2206c9e0fcd888241749b956f4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\probe-a\\geometry-probe\\export\\cotyledon-wall.10d",
+      "bytes": 67200,
+      "sha256": "a11befd47937e9a2426574bfdc4fb53069162dabf44a3022dc3869fe464091c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\probe-a\\geometry-probe\\export\\fetal-capillary-cast.10d",
+      "bytes": 13312,
+      "sha256": "33d797a897bffa3b494c4021523c7ba6ee136c39663e5e92c40ecc4cfd84eb25"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\probe-a\\geometry-probe\\export\\maternal-blood-cast.10d",
+      "bytes": 40000,
+      "sha256": "4a7a0253c286fcd3acea2378c50f4cabe47618eeca795de19fd34a24f921ea23"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\probe-a\\geometry-probe\\export\\villous-wall.10d",
+      "bytes": 67328,
+      "sha256": "d8dd049c327b1cfc1521950fd213c7644f7ff565679c81c3162e428457f06c82"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\strict\\export\\fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 310336,
+      "sha256": "e42102d6f4cae3856cdf7cb698eab9289f323ef754b286b0ce10461f4eca08a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\strict\\export\\full-wall-fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 478464,
+      "sha256": "8f139e14dde05e9896ce2260727466ee0ee868b5c8a1fb78482db8a7034aa1a0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\strict\\export\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.10d",
+      "bytes": 611136,
+      "sha256": "2e9f99b928edc94482e25b42f281d5e2cd54411e0d05b84e93cd8941285bee01"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\strict\\export\\maternal-intervillous-blood-space-lumen.10d",
+      "bytes": 607488,
+      "sha256": "41c00b9a12352b9aa5c5f73da07fb03940db8d5a20e39ebccec5a1d10005c841"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\strict\\export\\dissection\\basal-attachment-coronal.10d",
+      "bytes": 221312,
+      "sha256": "779a1aab05c24f174a908cc45a74c706c289428bcab1fabe5f94ce38855d76c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\strict\\export\\dissection\\cotyledon-open-coronal.10d",
+      "bytes": 865024,
+      "sha256": "771a3efd58020e17f8a72a8d49e0f2928fea85dc46f295bda89859da49535fb3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\strict\\export\\dissection\\fetal-capillary-cast.10d",
+      "bytes": 13312,
+      "sha256": "072d53943ddaba10b0dce4f99bb826491f981d73f3aca308315c65476ab747ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\strict\\export\\dissection\\maternal-blood-cast.10d",
+      "bytes": 189888,
+      "sha256": "22cad05546f7df38dadacfc9361fd95a69baf79edcbdcd6a621ef928996aad9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\strict\\export\\dissection\\paired-circulation-coronal.10d",
+      "bytes": 696576,
+      "sha256": "ad07f661511cc7315870f23c762a299baf0c422f9f1c9bbed276bae543816978"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-b\\native-field-2\\export\\fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 310336,
+      "sha256": "e42102d6f4cae3856cdf7cb698eab9289f323ef754b286b0ce10461f4eca08a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-b\\native-field-1\\export\\full-wall-fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 478464,
+      "sha256": "8f139e14dde05e9896ce2260727466ee0ee868b5c8a1fb78482db8a7034aa1a0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-b\\native-field-0\\export\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.10d",
+      "bytes": 611136,
+      "sha256": "2e9f99b928edc94482e25b42f281d5e2cd54411e0d05b84e93cd8941285bee01"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-b\\native-field-0\\export\\maternal-intervillous-blood-space-lumen.10d",
+      "bytes": 607488,
+      "sha256": "41c00b9a12352b9aa5c5f73da07fb03940db8d5a20e39ebccec5a1d10005c841"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-b\\geometry-probe\\export\\chamber-open.10d",
+      "bytes": 82624,
+      "sha256": "64a5a8ee3f631485d822ed425a9b97787334fc6f4a826f8ddd1c7e08f58b2602"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-b\\geometry-probe\\export\\fetal-cutter.10d",
+      "bytes": 13248,
+      "sha256": "c5f1bd580435df81aae6298e48f58b96907e0690d5fe9fb0c934033a4ea6fbf6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-b\\geometry-probe\\export\\maternal-chamber.10d",
+      "bytes": 189888,
+      "sha256": "4408d4a2228dadd6d531eb5275a21012490a8dea11ca88276a92309539c252db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-b\\geometry-probe\\export\\villous-wall.10d",
+      "bytes": 122560,
+      "sha256": "d920f374da3c7763d0493119b97b647c6489ed424af29f6da1c86d6a14ee729f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-b\\geometry-probe\\export\\wall-mesh.10d",
+      "bytes": 232000,
+      "sha256": "d4d1235babf2c636c7a9a504e50b34a959dcc2d15f73f371edcfefd03d555d3d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-b\\dissection\\export\\dissection\\basal-attachment-coronal.10d",
+      "bytes": 221312,
+      "sha256": "779a1aab05c24f174a908cc45a74c706c289428bcab1fabe5f94ce38855d76c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-b\\dissection\\export\\dissection\\cotyledon-open-coronal.10d",
+      "bytes": 865024,
+      "sha256": "771a3efd58020e17f8a72a8d49e0f2928fea85dc46f295bda89859da49535fb3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-b\\dissection\\export\\dissection\\fetal-capillary-cast.10d",
+      "bytes": 13312,
+      "sha256": "072d53943ddaba10b0dce4f99bb826491f981d73f3aca308315c65476ab747ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-b\\dissection\\export\\dissection\\maternal-blood-cast.10d",
+      "bytes": 189888,
+      "sha256": "22cad05546f7df38dadacfc9361fd95a69baf79edcbdcd6a621ef928996aad9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-b\\dissection\\export\\dissection\\paired-circulation-coronal.10d",
+      "bytes": 696576,
+      "sha256": "ad07f661511cc7315870f23c762a299baf0c422f9f1c9bbed276bae543816978"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-a\\native-field-2\\export\\fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 310336,
+      "sha256": "31d07c08e72613f513dc999ff9c6dbadea0a3278a3cff58904586c5f5f1a2109"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-a\\native-field-1\\export\\full-wall-fetal-chorionic-villous-capillary-lumen.10d",
+      "bytes": 478464,
+      "sha256": "23023312265798564d021e86cd27a48ba7e7fb0cd00f37c7d852c116f22f075e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-a\\native-field-0\\export\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.10d",
+      "bytes": 611136,
+      "sha256": "045b165bfe2f104f96e2d627d1b7a269a0578c733545fe8b13c4997092d89ca7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-a\\native-field-0\\export\\maternal-intervillous-blood-space-lumen.10d",
+      "bytes": 607488,
+      "sha256": "b94990b4bde8b2aa982d2c4741d645917589cf8ff525a22b4b55aa6295978995"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-a\\dissection\\export\\dissection\\basal-attachment-coronal.10d",
+      "bytes": 221312,
+      "sha256": "779a1aab05c24f174a908cc45a74c706c289428bcab1fabe5f94ce38855d76c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-a\\dissection\\export\\dissection\\cotyledon-open-coronal.10d",
+      "bytes": 865024,
+      "sha256": "3ebe0bc4af4dd25e105805042230340e4bb00bd9f06520061e5e949c753efcb8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-a\\dissection\\export\\dissection\\fetal-capillary-cast.10d",
+      "bytes": 13312,
+      "sha256": "072d53943ddaba10b0dce4f99bb826491f981d73f3aca308315c65476ab747ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-a\\dissection\\export\\dissection\\maternal-blood-cast.10d",
+      "bytes": 189888,
+      "sha256": "f2ebadbb91a69a7a9a12f373bb9ae3a516da770a3868361c8834ee06316f9a5d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-a\\dissection\\export\\dissection\\paired-circulation-coronal.10d",
+      "bytes": 697088,
+      "sha256": "2deb69e5ba8f39f0e8e4a3d49f7b1be9dfd82a4cceed017457b763a58aa9f6b8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-probe-b\\export\\chamber-open.10d",
+      "bytes": 82624,
+      "sha256": "64a5a8ee3f631485d822ed425a9b97787334fc6f4a826f8ddd1c7e08f58b2602"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-probe-b\\export\\fetal-cutter.10d",
+      "bytes": 13248,
+      "sha256": "c5f1bd580435df81aae6298e48f58b96907e0690d5fe9fb0c934033a4ea6fbf6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-probe-b\\export\\maternal-chamber.10d",
+      "bytes": 189888,
+      "sha256": "946c6bfe967f476e9bfd2fde54a2d9e72fa7ed9c4cb2bb108ccbabcc228c46ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-probe-b\\export\\villous-wall.10d",
+      "bytes": 122560,
+      "sha256": "a6dd936d8170b401059a4f2d9b7fdc31c7f5aee34a4e46677f4fc4bea1a053c2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-probe-b\\export\\wall-mesh.10d",
+      "bytes": 232000,
+      "sha256": "3f34d5e733ab4cb18665f90a6ef2d51b1b380f930053499a4bdeb9f93597e550"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\element.q42",
+      "bytes": 9790,
+      "sha256": "48162d029eeeba03a146ce22244cdaf4219908fdf113235cc2a0edac63e2ee60"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.q42",
+      "bytes": 9790,
+      "sha256": "e1ce265bde462832beb9419f67f0088f334bdb398a4b4eca18b575d534659135"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\strict\\export\\semantics\\element.q42",
+      "bytes": 9790,
+      "sha256": "48162d029eeeba03a146ce22244cdaf4219908fdf113235cc2a0edac63e2ee60"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\strict\\export\\semantics\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.q42",
+      "bytes": 9790,
+      "sha256": "e1ce265bde462832beb9419f67f0088f334bdb398a4b4eca18b575d534659135"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\export\\semantics\\element.q42",
+      "bytes": 9790,
+      "sha256": "48162d029eeeba03a146ce22244cdaf4219908fdf113235cc2a0edac63e2ee60"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\export\\semantics\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.q42",
+      "bytes": 9790,
+      "sha256": "e1ce265bde462832beb9419f67f0088f334bdb398a4b4eca18b575d534659135"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\element.q42",
+      "bytes": 9854,
+      "sha256": "08fced42a9d3c6abf12bd7d88d310a4086d9fab1a27a5392f05a81c7d1efbaea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.q42",
+      "bytes": 9854,
+      "sha256": "f51c4dea509e556b03d82a24fd95aad18b524a1f3f064d991284e77fa7fafc0a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\strict\\export\\semantics\\element.q42",
+      "bytes": 9854,
+      "sha256": "08fced42a9d3c6abf12bd7d88d310a4086d9fab1a27a5392f05a81c7d1efbaea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\strict\\export\\semantics\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.q42",
+      "bytes": 9854,
+      "sha256": "f51c4dea509e556b03d82a24fd95aad18b524a1f3f064d991284e77fa7fafc0a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\export\\semantics\\element.q42",
+      "bytes": 9854,
+      "sha256": "08fced42a9d3c6abf12bd7d88d310a4086d9fab1a27a5392f05a81c7d1efbaea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\export\\semantics\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.q42",
+      "bytes": 9854,
+      "sha256": "f51c4dea509e556b03d82a24fd95aad18b524a1f3f064d991284e77fa7fafc0a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\strict\\export\\semantics\\element.q42",
+      "bytes": 10159,
+      "sha256": "3707b914451fcd0727ae8b3d2fd2f310fd0d7c65de6e35923422b24440012533"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\strict\\export\\semantics\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.q42",
+      "bytes": 10159,
+      "sha256": "7a635eeb2e7adc44a10eeec1e40706fd645cbe63bf04d18ea35a8c1ebc01b969"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\export\\semantics\\element.q42",
+      "bytes": 10159,
+      "sha256": "3707b914451fcd0727ae8b3d2fd2f310fd0d7c65de6e35923422b24440012533"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\export\\semantics\\maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.q42",
+      "bytes": 10159,
+      "sha256": "7a635eeb2e7adc44a10eeec1e40706fd645cbe63bf04d18ea35a8c1ebc01b969"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\strict\\export\\sections\\coronal-cotyledon-tree.json",
+      "bytes": 1272,
+      "sha256": "190d650c5e99cd7a096b325f82a2441bc43d17be89a3a5e53cf6c548c7e8c18d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\section-sources\\maternal-intervillous-blood-space-lumen\\export\\sections\\coronal-cotyledon-tree.json",
+      "bytes": 1272,
+      "sha256": "190d650c5e99cd7a096b325f82a2441bc43d17be89a3a5e53cf6c548c7e8c18d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-mixed-control-and-local-registration\\export\\sections\\coronal-cotyledon-tree.json",
+      "bytes": 1272,
+      "sha256": "190d650c5e99cd7a096b325f82a2441bc43d17be89a3a5e53cf6c548c7e8c18d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\strict\\export\\sections\\coronal-cotyledon-tree.json",
+      "bytes": 1272,
+      "sha256": "190d650c5e99cd7a096b325f82a2441bc43d17be89a3a5e53cf6c548c7e8c18d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\section-sources\\maternal-intervillous-blood-space-lumen\\export\\sections\\coronal-cotyledon-tree.json",
+      "bytes": 1272,
+      "sha256": "190d650c5e99cd7a096b325f82a2441bc43d17be89a3a5e53cf6c548c7e8c18d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\retained-detached-canonical\\canonical\\export\\sections\\coronal-cotyledon-tree.json",
+      "bytes": 1272,
+      "sha256": "190d650c5e99cd7a096b325f82a2441bc43d17be89a3a5e53cf6c548c7e8c18d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-d\\native-field-0\\export\\sections\\coronal-cotyledon-tree.json",
+      "bytes": 1272,
+      "sha256": "190d650c5e99cd7a096b325f82a2441bc43d17be89a3a5e53cf6c548c7e8c18d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-c\\native-field-0\\export\\sections\\coronal-cotyledon-tree.json",
+      "bytes": 1272,
+      "sha256": "3482ba0e7caccb9c7881d62711484bfddeffe5e0082d7a31d22ef0d0ad3f183d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-b\\native-field-0\\export\\sections\\coronal-cotyledon-tree.json",
+      "bytes": 1272,
+      "sha256": "0121f4e166f72a313da87cade89ea5244b3b39573d08571e6b7162fd715e3635"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\proof-a\\native-field-0\\export\\sections\\coronal-cotyledon-tree.json",
+      "bytes": 1272,
+      "sha256": "658515d8f12f08427b8e02389ee16b23bed0963c66acf225c0d381a1fa343f1a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\canonical\\strict\\export\\sections\\coronal-cotyledon-tree.json",
+      "bytes": 1272,
+      "sha256": "13e80b707c005cba03cd9d28511bd8eea258ac98c3e349b905ba466f722f1d3a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-b\\native-field-0\\export\\sections\\coronal-cotyledon-tree.json",
+      "bytes": 1272,
+      "sha256": "13e80b707c005cba03cd9d28511bd8eea258ac98c3e349b905ba466f722f1d3a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\dev-placental-villus-r2\\attachment-proof-a\\native-field-0\\export\\sections\\coronal-cotyledon-tree.json",
+      "bytes": 1272,
+      "sha256": "a35333dc3356e0102d9d2f1e8e414154d957a8a2f4a1294d0d8aead136f4fb7c"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}

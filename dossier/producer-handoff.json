@@ -1,0 +1,785 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "job": "DEV-PLACENTAL-MICRO",
+  "assetId": "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space:r2",
+  "producer": "w65-p4-placental-chorionic-villus",
+  "candidateRun": "canonical",
+  "memberKey": "outputs/maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.10d",
+  "reopenMatch": true,
+  "identity": {
+    "sha256": "2e9f99b928edc94482e25b42f281d5e2cd54411e0d05b84e93cd8941285bee01",
+    "archetype_entity_id": "a76264c0b180090beffc9a9498e37d09",
+    "bytes": 611136,
+    "typed": {
+      "0x304": 1,
+      "0x305": 4,
+      "0x306": 1,
+      "0x307": 1
+    },
+    "section_types": {
+      "0x01": 224488,
+      "0x07": 154,
+      "0x08": 10625,
+      "0x0f": 448,
+      "0x10": 480,
+      "0x12": 64,
+      "0x18": 374464
+    },
+    "has_sdfb": true,
+    "has_holo": true,
+    "has_cbld": true,
+    "has_aref": false,
+    "has_iovr": false,
+    "has_inst": false,
+    "has_skl2": true,
+    "holo_magic": "HOLO",
+    "sdfb_magic": "SDFB",
+    "cbld_magic": "CBLD",
+    "inline_mesh": true,
+    "mesh_vertex_count": 12472,
+    "mesh_triangle_count": 24936
+  },
+  "sections": [
+    {
+      "key": "coronal-cotyledon-tree",
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/sections/coronal-cotyledon-tree.json",
+      "displayLabel": "Coronal cotyledon chamber through floating villous tips",
+      "plane_abcd": [
+        0.0,
+        0.0,
+        1.0,
+        0.006
+      ],
+      "offsetM": 0.006,
+      "rosterSection": "coronal-cotyledon-tree",
+      "angleDegrees": 0,
+      "reason": "Exact cardinal station through the named maternal landmark.",
+      "expectedLumenIri": "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space:r2#maternal-intervillous-blood-space-lumen",
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/maternal-intervillous-blood-space-lumen.10d",
+        "sha256": "41c00b9a12352b9aa5c5f73da07fb03940db8d5a20e39ebccec5a1d10005c841",
+        "bytes": 607488
+      },
+      "sourceShaBound": true,
+      "wall_triangles": 9780,
+      "lumen_triangles": 10678,
+      "lumenPicks": [
+        {
+          "first_index": 202038,
+          "index_count": 32034,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space:r2#maternal-intervillous-blood-space-lumen",
+          "semantic_id_hex": "0e1b9bf45e5df5a9",
+          "surface_region": 2
+        }
+      ],
+      "pass": true
+    },
+    {
+      "key": "axial-terminal-villi",
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/sections/axial-terminal-villi.json",
+      "displayLabel": "Axial terminal villus and sequestered fetal capillary",
+      "plane_abcd": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0062
+      ],
+      "offsetM": -0.0062,
+      "rosterSection": "axial-terminal-villi",
+      "angleDegrees": 0,
+      "reason": "The exact axial plane intersects fetal capillary and the maternal space surrounding the same villus. Keep that plane with a same-frame isolated villous tissue field for the fetal pick.",
+      "expectedLumenIri": "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space:r2#fetal-chorionic-villous-capillary-lumen",
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/fetal-chorionic-villous-capillary-lumen.10d",
+        "sha256": "e42102d6f4cae3856cdf7cb698eab9289f323ef754b286b0ce10461f4eca08a3",
+        "bytes": 310336
+      },
+      "sourceShaBound": true,
+      "wall_triangles": 4770,
+      "lumen_triangles": 360,
+      "lumenPicks": [
+        {
+          "first_index": 81777,
+          "index_count": 1080,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space:r2#fetal-chorionic-villous-capillary-lumen",
+          "semantic_id_hex": "0470bc2e69282316",
+          "surface_region": 2
+        }
+      ],
+      "pass": true
+    },
+    {
+      "key": "sagittal-spiral-artery-inflow",
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/sections/sagittal-spiral-artery-inflow.json",
+      "displayLabel": "Sagittal maternal spiral-arterial mouth and intervillous chamber",
+      "plane_abcd": [
+        1.0,
+        0.0,
+        0.0,
+        0.022
+      ],
+      "offsetM": 0.022,
+      "rosterSection": "sagittal-spiral-artery-inflow",
+      "angleDegrees": 0,
+      "reason": "Exact cardinal station through the named maternal landmark.",
+      "expectedLumenIri": "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space:r2#maternal-intervillous-blood-space-lumen",
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/maternal-intervillous-blood-space-lumen.10d",
+        "sha256": "41c00b9a12352b9aa5c5f73da07fb03940db8d5a20e39ebccec5a1d10005c841",
+        "bytes": 607488
+      },
+      "sourceShaBound": true,
+      "wall_triangles": 8506,
+      "lumen_triangles": 7494,
+      "lumenPicks": [
+        {
+          "first_index": 117756,
+          "index_count": 22482,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space:r2#maternal-intervillous-blood-space-lumen",
+          "semantic_id_hex": "0e1b9bf45e5df5a9",
+          "surface_region": 2
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "cavityIriGate": {
+    "primary10dFullIris": {
+      "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space:r2#maternal-intervillous-blood-space-lumen": true,
+      "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space:r2#fetal-chorionic-villous-capillary-lumen": true
+    },
+    "sections": [
+      {
+        "key": "coronal-cotyledon-tree",
+        "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/sections/coronal-cotyledon-tree.json",
+        "displayLabel": "Coronal cotyledon chamber through floating villous tips",
+        "plane_abcd": [
+          0.0,
+          0.0,
+          1.0,
+          0.006
+        ],
+        "offsetM": 0.006,
+        "rosterSection": "coronal-cotyledon-tree",
+        "angleDegrees": 0,
+        "reason": "Exact cardinal station through the named maternal landmark.",
+        "expectedLumenIri": "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space:r2#maternal-intervillous-blood-space-lumen",
+        "source": {
+          "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/maternal-intervillous-blood-space-lumen.10d",
+          "sha256": "41c00b9a12352b9aa5c5f73da07fb03940db8d5a20e39ebccec5a1d10005c841",
+          "bytes": 607488
+        },
+        "sourceShaBound": true,
+        "wall_triangles": 9780,
+        "lumen_triangles": 10678,
+        "lumenPicks": [
+          {
+            "first_index": 202038,
+            "index_count": 32034,
+            "instance_slot": 0,
+            "iri": "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space:r2#maternal-intervillous-blood-space-lumen",
+            "semantic_id_hex": "0e1b9bf45e5df5a9",
+            "surface_region": 2
+          }
+        ],
+        "pass": true
+      },
+      {
+        "key": "axial-terminal-villi",
+        "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/sections/axial-terminal-villi.json",
+        "displayLabel": "Axial terminal villus and sequestered fetal capillary",
+        "plane_abcd": [
+          0.0,
+          1.0,
+          0.0,
+          -0.0062
+        ],
+        "offsetM": -0.0062,
+        "rosterSection": "axial-terminal-villi",
+        "angleDegrees": 0,
+        "reason": "The exact axial plane intersects fetal capillary and the maternal space surrounding the same villus. Keep that plane with a same-frame isolated villous tissue field for the fetal pick.",
+        "expectedLumenIri": "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space:r2#fetal-chorionic-villous-capillary-lumen",
+        "source": {
+          "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/fetal-chorionic-villous-capillary-lumen.10d",
+          "sha256": "e42102d6f4cae3856cdf7cb698eab9289f323ef754b286b0ce10461f4eca08a3",
+          "bytes": 310336
+        },
+        "sourceShaBound": true,
+        "wall_triangles": 4770,
+        "lumen_triangles": 360,
+        "lumenPicks": [
+          {
+            "first_index": 81777,
+            "index_count": 1080,
+            "instance_slot": 0,
+            "iri": "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space:r2#fetal-chorionic-villous-capillary-lumen",
+            "semantic_id_hex": "0470bc2e69282316",
+            "surface_region": 2
+          }
+        ],
+        "pass": true
+      },
+      {
+        "key": "sagittal-spiral-artery-inflow",
+        "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/sections/sagittal-spiral-artery-inflow.json",
+        "displayLabel": "Sagittal maternal spiral-arterial mouth and intervillous chamber",
+        "plane_abcd": [
+          1.0,
+          0.0,
+          0.0,
+          0.022
+        ],
+        "offsetM": 0.022,
+        "rosterSection": "sagittal-spiral-artery-inflow",
+        "angleDegrees": 0,
+        "reason": "Exact cardinal station through the named maternal landmark.",
+        "expectedLumenIri": "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space:r2#maternal-intervillous-blood-space-lumen",
+        "source": {
+          "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/maternal-intervillous-blood-space-lumen.10d",
+          "sha256": "41c00b9a12352b9aa5c5f73da07fb03940db8d5a20e39ebccec5a1d10005c841",
+          "bytes": 607488
+        },
+        "sourceShaBound": true,
+        "wall_triangles": 8506,
+        "lumen_triangles": 7494,
+        "lumenPicks": [
+          {
+            "first_index": 117756,
+            "index_count": 22482,
+            "instance_slot": 0,
+            "iri": "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space:r2#maternal-intervillous-blood-space-lumen",
+            "semantic_id_hex": "0e1b9bf45e5df5a9",
+            "surface_region": 2
+          }
+        ],
+        "pass": true
+      }
+    ],
+    "pass": true
+  },
+  "observations": [
+    "Composite illustrative specimen with nonuniform magnification and analytical crop caps. The native closed tissue has a continuous anchoring villus at the basal decidual surface and a shared chorionic-plate origin. Syncytiotrophoblast is represented by the blood-facing terminal and floating villous surface, with no resolved cell or membrane thickness. The fetal cavity is a short capped segment. Spiral inlet and intervillous space share the maternal cavity. The model does not infer donor data, exchange rate or hemodynamics.",
+    "The exact axial plane intersects fetal capillary and the maternal space surrounding the same villus. Keep that plane with a same-frame isolated villous tissue field for the fetal pick.",
+    "The two full-wall signed grids preserve separated fetal and maternal compartments. Maternal inflow landmarks share the same positive component as the intervillous landmarks.",
+    "The exact horizontal cut carries the fetal pick from the retained isolated villous seal. The same full-wall plane retains both compartment contours as a diagnostic control. Alternating loft quad diagonals have a bounded interpolation difference; two local terminal caps close the isolated source beyond the section.",
+    "Registered colored views expose the villous tissue and the fitted fetal capillary cast separately.",
+    "The crop is a term-stage anatomical teaching hypothesis with no clinical approval."
+  ],
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/author.py",
+      "sha256": "86ba278f009790a7dbf6f3fb99148e082d1863f52bb9127f01077eb41c551537",
+      "bytes": 75949
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/sculpt.py",
+      "sha256": "e0f927063dcc21004d5b3ba5856278977a5f396d9c5b1361824b6c4d802012e5",
+      "bytes": 5832
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/attachment.py",
+      "sha256": "a2986e5119df9139d46a69f6447e67bdf4a444b457a3c9836ffb34d89f55844a",
+      "bytes": 3537
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.10d",
+      "sha256": "2e9f99b928edc94482e25b42f281d5e2cd54411e0d05b84e93cd8941285bee01",
+      "bytes": 611136
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.sdfb",
+      "sha256": "e23e0494079b104d9875a1eb5cd2e5885b2e95cdcc23c0ee07d45666d55433e1",
+      "bytes": 374464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.hmc",
+      "sha256": "2699a82304ae8b7a55ae5529ccb061d740b1364195dce8d2050646a65812feeb",
+      "bytes": 14176319
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/strict/maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.hmc",
+      "sha256": "2699a82304ae8b7a55ae5529ccb061d740b1364195dce8d2050646a65812feeb",
+      "bytes": 14176319
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/verification.json",
+      "sha256": "e270e20d242396e6bdf9e8385350d2de19260f078b7e4bd80dbea416a7526bab",
+      "bytes": 95750
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/canonical-verify.log",
+      "sha256": "1363e1c8acdd34cb6acb3f22884f9720fe30f27079976b679f80c69a129a707a",
+      "bytes": 5034
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/semantic-parity.json",
+      "sha256": "177c26b5b59a5be56ee0e23ddfacd57c7c4a356f0502ffa7f38d9b2db1beabe5",
+      "bytes": 165223
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/source-register.json",
+      "sha256": "a2d1814790f959709ba2cf5b21a4ab25ea422f25b2e2d8de919136ffbe5aadb1",
+      "bytes": 3246
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/model-parameter-ledger.json",
+      "sha256": "61225e88ed6144e85643d6434d2ba31eb64f6abafd9b27cad1a0d142cd64e1ea",
+      "bytes": 4555
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/native-model-validation.json",
+      "sha256": "c64d903f0ae39766141228ddc2a3b78cc8b65980c8c05c6264ad8d9602959be7",
+      "bytes": 4262
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/hmc-member-sha256.json",
+      "sha256": "6f8e612f3e63d29d59116726a770ef19a5caee99adc8dc4026dc4d4d4e571c51",
+      "bytes": 7221
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/skl2-cavity-children.json",
+      "sha256": "78228de4b67b31c03efeeeea02d00eaa10e23354244f29a4b2631d5619cbaad2",
+      "bytes": 2969
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/repack.vibe",
+      "sha256": "9e28141427ecd57cd8fd2ca87fbd8e009a036fff3c2ca5203470bf8bf144090a",
+      "bytes": 4062
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/source.vibe",
+      "sha256": "5cecbf4a77d40adee58aeeba0bb31aaf344e77131e1fd4b92418f477af9a6dc3",
+      "bytes": 327384
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/element.n3",
+      "sha256": "9e6c79d519f4e95df147a1f3f54623fa87ed60a6cc8090efbd2987abd6e603ab",
+      "bytes": 16132
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/element.q42",
+      "sha256": "3707b914451fcd0727ae8b3d2fd2f310fd0d7c65de6e35923422b24440012533",
+      "bytes": 10159
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.q42",
+      "sha256": "7a635eeb2e7adc44a10eeec1e40706fd645cbe63bf04d18ea35a8c1ebc01b969",
+      "bytes": 10159
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/element.shacl.ttl",
+      "sha256": "7d304fcb505e22002844d4e94d0f14df6206ebaa3ae74bfd64ca3ce1e4ce8389",
+      "bytes": 1853
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/element.shex",
+      "sha256": "2d64e7502ee287c7889c379659df39992370964ad2b00bdc0dc18d27b1c9fa55",
+      "bytes": 509
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/partonomy-rules.n3",
+      "sha256": "939db6a9c5a4f736da13ae6e2a73e79391f99704b2724870847108e98dfe866c",
+      "bytes": 597
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/rights/authorship.n3",
+      "sha256": "56089f5d66a201b72b6b2c1c9146b50f6db7a1490a527cc5575d70059f8d4a8e",
+      "bytes": 630
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/manifest.q42.yaml",
+      "sha256": "0551217dd90c6408b721867939a3e065c33e230758313ece229172a050f3976e",
+      "bytes": 4073
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/species.md",
+      "sha256": "c9ac71fb974e513e436ed843d79115b14fcd3638b32dd718a98e6143e641edbe",
+      "bytes": 2918
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/preview/front-view-assumed.png",
+      "sha256": "7f5c9321e3a7798b2945886a6c157af0941ba376eddce78777ca18db3a2fe477",
+      "bytes": 307580
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/preview/side-view-assumed.png",
+      "sha256": "cc78796b0654d2b493faf66b12e76e52f5214145ef8dacad1c94892571d9668f",
+      "bytes": 221871
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "8393acc9925c177e1dba93048a9f355804339a5b01003a366c0611c1199c0d20",
+      "bytes": 258010
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/section-sources/fetal-chorionic-villous-capillary-lumen/produce.log",
+      "sha256": "3ba6657002760b4b32e6cb45cce9ae1c76bf2e465bebfe47852d95e241454895",
+      "bytes": 367
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/section-sources/fetal-chorionic-villous-capillary-lumen/source-leaf.hmc",
+      "sha256": "de15deb2f01fe6f6151eae4b12ef9af46dd58b6b47183a556734931cb66121c6",
+      "bytes": 841711
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/section-sources/fetal-chorionic-villous-capillary-lumen/source.vibe",
+      "sha256": "952be355cf4f23d52e199d7bf29a374dac6e64068448a8ba38613ea4254e783a",
+      "bytes": 327072
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/section-sources/full-wall-fetal-chorionic-villous-capillary-lumen/produce.log",
+      "sha256": "51b5d2989e7bde781d4873263d2dc1a2ab07c36b5e4d3ae20cdd0a97705170c5",
+      "bytes": 367
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/section-sources/full-wall-fetal-chorionic-villous-capillary-lumen/source-leaf.hmc",
+      "sha256": "51f388237dea00cabd4b316c477dcc0c0604d41a1133d0a848ce38912ee564ea",
+      "bytes": 1071118
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/section-sources/full-wall-fetal-chorionic-villous-capillary-lumen/source.vibe",
+      "sha256": "7a1046fb76c95e27c73246e58efc4cb2100918de044403a70a511d0ab338bddf",
+      "bytes": 326942
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/section-sources/maternal-intervillous-blood-space-lumen/produce.log",
+      "sha256": "3395a807d52c52f45b600fb01424e6c5c60de409487ec15b27b16150815c2e97",
+      "bytes": 367
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/section-sources/maternal-intervillous-blood-space-lumen/source-leaf.hmc",
+      "sha256": "9149b1b14f57e70c87bcc333011d1e036e20c22072b337269013b1848e60452d",
+      "bytes": 2334291
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/section-sources/maternal-intervillous-blood-space-lumen/source.vibe",
+      "sha256": "767ab7e41189be80e445e4bda6bb71728b0f3fc6111a0c82a8ffb53ea3292a92",
+      "bytes": 330850
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/section-sources/maternal-intervillous-blood-space-lumen/export/maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.10d",
+      "sha256": "2e9f99b928edc94482e25b42f281d5e2cd54411e0d05b84e93cd8941285bee01",
+      "bytes": 611136
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/section-sources/maternal-intervillous-blood-space-lumen/export/maternal-fetal-kotyledon-chorionic-stem-villus-syncytiotrophoblast-and-intervillous-space.sdfb",
+      "sha256": "e23e0494079b104d9875a1eb5cd2e5885b2e95cdcc23c0ee07d45666d55433e1",
+      "bytes": 374464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/section-sources/maternal-intervillous-blood-space-lumen/export/maternal-intervillous-blood-space-lumen.10d",
+      "sha256": "41c00b9a12352b9aa5c5f73da07fb03940db8d5a20e39ebccec5a1d10005c841",
+      "bytes": 607488
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/section-sources/maternal-intervillous-blood-space-lumen/export/maternal-intervillous-blood-space-lumen.sdfb",
+      "sha256": "e23e0494079b104d9875a1eb5cd2e5885b2e95cdcc23c0ee07d45666d55433e1",
+      "bytes": 374464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/section-sources/maternal-intervillous-blood-space-lumen/export/sections/coronal-cotyledon-tree.json",
+      "sha256": "13e80b707c005cba03cd9d28511bd8eea258ac98c3e349b905ba466f722f1d3a",
+      "bytes": 1272
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/section-sources/maternal-intervillous-blood-space-lumen/export/sections/sagittal-spiral-artery-inflow.json",
+      "sha256": "4e5a7fe4195ba36b7760970d103aeed9da488c8a31483844f535b2dc4c9b8a36",
+      "bytes": 1269
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/section-sources/full-wall-fetal-chorionic-villous-capillary-lumen/export/full-wall-fetal-chorionic-villous-capillary-lumen.10d",
+      "sha256": "8f139e14dde05e9896ce2260727466ee0ee868b5c8a1fb78482db8a7034aa1a0",
+      "bytes": 478464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/section-sources/full-wall-fetal-chorionic-villous-capillary-lumen/export/full-wall-fetal-chorionic-villous-capillary-lumen.sdfb",
+      "sha256": "8d4fb2cdd253a0a9e3e6f45e9acc3695ab14d666db1a2e39e2926938865ec602",
+      "bytes": 245440
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/section-sources/full-wall-fetal-chorionic-villous-capillary-lumen/export/diagnostics/full-wall-axial-terminal-villi.json",
+      "sha256": "0712956c77d91f734b4c4e0c8c4f1bc580761e149bf34ea97d891d40fb74da76",
+      "bytes": 1273
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/section-sources/fetal-chorionic-villous-capillary-lumen/export/fetal-chorionic-villous-capillary-lumen.10d",
+      "sha256": "e42102d6f4cae3856cdf7cb698eab9289f323ef754b286b0ce10461f4eca08a3",
+      "bytes": 310336
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/section-sources/fetal-chorionic-villous-capillary-lumen/export/fetal-chorionic-villous-capillary-lumen.sdfb",
+      "sha256": "a202ca76e367648ecb9e47f3653e8953d8c64e72403e9a80380f17894fdee529",
+      "bytes": 186688
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/section-sources/fetal-chorionic-villous-capillary-lumen/export/sections/axial-terminal-villi.json",
+      "sha256": "e2672b485cc01f8cbd0bc939addfc1bd65529828006fb0dde1d349e557d4fd22",
+      "bytes": 1268
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-source/produce.log",
+      "sha256": "d3815aeec5ab746a91a78acc441ae5bbab9ad07322858bb46239eaa24f8b38e5",
+      "bytes": 359
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-source/source-leaf.hmc",
+      "sha256": "4c37ca41ca605bc81e59665c9359bc95fc28110b2542474cba94244eeb5bbdf7",
+      "bytes": 2466741
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-source/source.vibe",
+      "sha256": "fc732f8595d46ac3d856687358341a4602a129c96f769938b496853c0bf3b735",
+      "bytes": 329581
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-source/export/dissection/basal-attachment-coronal.10d",
+      "sha256": "779a1aab05c24f174a908cc45a74c706c289428bcab1fabe5f94ce38855d76c7",
+      "bytes": 221312
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-source/export/dissection/basal-attachment-coronal.png",
+      "sha256": "ffa35fad201f367c94440fec9c3cd0e37974c109b0a8d57127fa1ef497877372",
+      "bytes": 16721
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-source/export/dissection/cotyledon-open-coronal.10d",
+      "sha256": "771a3efd58020e17f8a72a8d49e0f2928fea85dc46f295bda89859da49535fb3",
+      "bytes": 865024
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-source/export/dissection/cotyledon-open-coronal.png",
+      "sha256": "dd77907d6a0214196f43a966d6b877f40ef49c8c2f1d9ae3457b3880cf3aa56c",
+      "bytes": 46580
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-source/export/dissection/fetal-capillary-cast.10d",
+      "sha256": "072d53943ddaba10b0dce4f99bb826491f981d73f3aca308315c65476ab747ee",
+      "bytes": 13312
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-source/export/dissection/maternal-blood-cast.10d",
+      "sha256": "22cad05546f7df38dadacfc9361fd95a69baf79edcbdcd6a621ef928996aad9e",
+      "bytes": 189888
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-source/export/dissection/paired-circulation-coronal.10d",
+      "sha256": "ad07f661511cc7315870f23c762a299baf0c422f9f1c9bbed276bae543816978",
+      "bytes": 696576
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-source/export/dissection/paired-circulation-coronal.png",
+      "sha256": "4ea7bb1abf2f81eb0e185321f565929947d9e2cbc7159bb2e8a4a92962720b1d",
+      "bytes": 43077
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-preview/basal-attachment-coronal/front-view-assumed.png",
+      "sha256": "32164fb402794fe1d61b1f22e60842086d350619d60275314ddd44d7e215510f",
+      "bytes": 103066
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-preview/basal-attachment-coronal/index.html",
+      "sha256": "5fa1ec3f01611feddd9a766cc96a91818622578f661cd6d45ee5d9abf73373bb",
+      "bytes": 425390
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-preview/basal-attachment-coronal/review-receipt.json",
+      "sha256": "eb99ce47b42a43c32d7e2d5d5dfd1afe53e0d4b40e1cad5c6fee4368875294b5",
+      "bytes": 3759
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-preview/basal-attachment-coronal/side-view-assumed.png",
+      "sha256": "2ec536f34ebcd84ab4a99b032977a8370cd71544403f851a7a128c318e2ab5fc",
+      "bytes": 91223
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-preview/basal-attachment-coronal/three-quarter-view-assumed.png",
+      "sha256": "6ca0e7ace9adceb487dd84301ff080459d5d94ad727488d9acd50f7e6b024780",
+      "bytes": 107799
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-preview/cotyledon-open-coronal/front-view-assumed.png",
+      "sha256": "95733a6a841bfb73d306faac8364935aac9189915536169b753848c553265ccc",
+      "bytes": 156989
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-preview/cotyledon-open-coronal/index.html",
+      "sha256": "27d2dcddb2819830b31fb2582b7981a883387fc7c8448b50716810398e3dd990",
+      "bytes": 598347
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-preview/cotyledon-open-coronal/review-receipt.json",
+      "sha256": "63a0760785702fa20c3799e1fc760a5b28ee06ef145d4da58ca266ba31dd4efd",
+      "bytes": 3753
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-preview/cotyledon-open-coronal/side-view-assumed.png",
+      "sha256": "465a28554743e791eb4d66b1bce9b69b3bd11552c544dfee6e2990782f5e260b",
+      "bytes": 111997
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-preview/cotyledon-open-coronal/three-quarter-view-assumed.png",
+      "sha256": "06bfbf9fb218fc9a6ca4bf9ce85b8aea91579c63c8b79f68f887d74ac26b0c06",
+      "bytes": 162827
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-preview/paired-circulation-coronal/front-view-assumed.png",
+      "sha256": "32b1156f64875ce6499cfeed896ea4ddddcf031ad21a400540f4c58822264375",
+      "bytes": 221221
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-preview/paired-circulation-coronal/index.html",
+      "sha256": "bd9366c4c40667474893ee6141a052194de78064173e0e66b820e941330ac6d5",
+      "bytes": 738632
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-preview/paired-circulation-coronal/review-receipt.json",
+      "sha256": "515e4a38393f4612c61541b961ef3a012960624b55019ecb5715dfa0921a4c0e",
+      "bytes": 3755
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-preview/paired-circulation-coronal/side-view-assumed.png",
+      "sha256": "7e233b256df18f1007ab6cd4e831a8af72b975daed1a3960956e9aa843d2d048",
+      "bytes": 98743
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/dissection-preview/paired-circulation-coronal/three-quarter-view-assumed.png",
+      "sha256": "0910230b9e77fa306b57d0f021539fdedc12e478ab249416c0b3005de18e00e0",
+      "bytes": 217053
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/geometry-probe/produce.log",
+      "sha256": "de7a37dc8913684f3c4a14da90df4d5a69897c4eb2275a94931a7531fb4d086e",
+      "bytes": 367
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/geometry-probe/source-leaf.hmc",
+      "sha256": "8671a366cdbe0c1910b4fbd46c15073db731fd2c364112af57f008f7f5fe5fff",
+      "bytes": 995483
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/geometry-probe/source.vibe",
+      "sha256": "8f48fccf22b90cf9554a1f3fd009812c472f7bdb312f6be889be8745f8dfedf0",
+      "bytes": 327362
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/geometry-probe/export/chamber-open.10d",
+      "sha256": "64a5a8ee3f631485d822ed425a9b97787334fc6f4a826f8ddd1c7e08f58b2602",
+      "bytes": 82624
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/geometry-probe/export/fetal-cutter.10d",
+      "sha256": "c5f1bd580435df81aae6298e48f58b96907e0690d5fe9fb0c934033a4ea6fbf6",
+      "bytes": 13248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/geometry-probe/export/maternal-chamber.10d",
+      "sha256": "4408d4a2228dadd6d531eb5275a21012490a8dea11ca88276a92309539c252db",
+      "bytes": 189888
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/geometry-probe/export/villous-wall.10d",
+      "sha256": "d920f374da3c7763d0493119b97b647c6489ed424af29f6da1c86d6a14ee729f",
+      "bytes": 122560
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/geometry-probe/export/wall-mesh.10d",
+      "sha256": "d4d1235babf2c636c7a9a504e50b34a959dcc2d15f73f371edcfefd03d555d3d",
+      "bytes": 232000
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/sections/axial-terminal-villi.json",
+      "sha256": "e2672b485cc01f8cbd0bc939addfc1bd65529828006fb0dde1d349e557d4fd22",
+      "bytes": 1268
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/sections/coronal-cotyledon-tree.json",
+      "sha256": "13e80b707c005cba03cd9d28511bd8eea258ac98c3e349b905ba466f722f1d3a",
+      "bytes": 1272
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/sections/sagittal-spiral-artery-inflow.json",
+      "sha256": "4e5a7fe4195ba36b7760970d103aeed9da488c8a31483844f535b2dc4c9b8a36",
+      "bytes": 1269
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/diagnostics/full-wall-axial-terminal-villi.json",
+      "sha256": "0712956c77d91f734b4c4e0c8c4f1bc580761e149bf34ea97d891d40fb74da76",
+      "bytes": 1273
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/dissection/basal-attachment-coronal.10d",
+      "sha256": "779a1aab05c24f174a908cc45a74c706c289428bcab1fabe5f94ce38855d76c7",
+      "bytes": 221312
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/dissection/basal-attachment-coronal.png",
+      "sha256": "ffa35fad201f367c94440fec9c3cd0e37974c109b0a8d57127fa1ef497877372",
+      "bytes": 16721
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/dissection/cotyledon-open-coronal.10d",
+      "sha256": "771a3efd58020e17f8a72a8d49e0f2928fea85dc46f295bda89859da49535fb3",
+      "bytes": 865024
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/dissection/cotyledon-open-coronal.png",
+      "sha256": "dd77907d6a0214196f43a966d6b877f40ef49c8c2f1d9ae3457b3880cf3aa56c",
+      "bytes": 46580
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/dissection/fetal-capillary-cast.10d",
+      "sha256": "072d53943ddaba10b0dce4f99bb826491f981d73f3aca308315c65476ab747ee",
+      "bytes": 13312
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/dissection/maternal-blood-cast.10d",
+      "sha256": "22cad05546f7df38dadacfc9361fd95a69baf79edcbdcd6a621ef928996aad9e",
+      "bytes": 189888
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/dissection/paired-circulation-coronal.10d",
+      "sha256": "ad07f661511cc7315870f23c762a299baf0c422f9f1c9bbed276bae543816978",
+      "bytes": 696576
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/dissection/paired-circulation-coronal.png",
+      "sha256": "4ea7bb1abf2f81eb0e185321f565929947d9e2cbc7159bb2e8a4a92962720b1d",
+      "bytes": 43077
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/maternal-intervillous-blood-space-lumen.10d",
+      "sha256": "41c00b9a12352b9aa5c5f73da07fb03940db8d5a20e39ebccec5a1d10005c841",
+      "bytes": 607488
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/maternal-intervillous-blood-space-lumen.sdfb",
+      "sha256": "e23e0494079b104d9875a1eb5cd2e5885b2e95cdcc23c0ee07d45666d55433e1",
+      "bytes": 374464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/full-wall-fetal-chorionic-villous-capillary-lumen.10d",
+      "sha256": "8f139e14dde05e9896ce2260727466ee0ee868b5c8a1fb78482db8a7034aa1a0",
+      "bytes": 478464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/full-wall-fetal-chorionic-villous-capillary-lumen.sdfb",
+      "sha256": "8d4fb2cdd253a0a9e3e6f45e9acc3695ab14d666db1a2e39e2926938865ec602",
+      "bytes": 245440
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/fetal-chorionic-villous-capillary-lumen.10d",
+      "sha256": "e42102d6f4cae3856cdf7cb698eab9289f323ef754b286b0ce10461f4eca08a3",
+      "bytes": 310336
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/canonical/export/fetal-chorionic-villous-capillary-lumen.sdfb",
+      "sha256": "a202ca76e367648ecb9e47f3653e8953d8c64e72403e9a80380f17894fdee529",
+      "bytes": 186688
+    }
+  ]
+}
